@@ -5,10 +5,10 @@
 - 上游固定提交：`93d39af1870675611f2542b4aa417cd42b2314a0`
 - 同步日期：2026-12-02
 - 上游声明：79 项专业 Skills + Router；12 个引擎方向；Apache-2.0。
-- 本次同步：更新 Router、README、LICENSE、NOTICE、版本/安装/兼容/格式文档、校验器；新增 `unity-build-size` 和 `game-docs` 两项 Skill 及其 references/scripts/agents 元数据。
-- 保留原有：原仓库已有的 77 项 Skill、用户自编写的 `ai-game-art-pipeline`、`2D美术资产与运行时交付规范.md`、`小游戏开发工作室技能` 等均继续保留。
+- 本次同步：更新 Router、README、LICENSE、NOTICE、版本/安装/兼容/格式文档、校验器；保留原有 77 项技能文件的既有快照（本次未逐项刷新全部旧技能正文）；新增 `unity-build-size` 和 `game-docs` 两项 Skill 及其 references/scripts/agents 元数据。
+- 保留原有：原仓库已有的 77 项 Skill、仓库既有的 `ai-game-art-pipeline`、`2D美术资产与运行时交付规范.md`、`小游戏开发工作室技能` 等均继续保留。
 - 导入策略：原文保留；第三方技能默认 B 级（已导入、未在用户具体项目验证）；脚本只作为技能资产，不因导入自动执行。
-- 更新策略：以本目录为仓库内固定快照；更新时先比较上游 commit、技能目录差异、许可证与脚本，再做校验；不得覆盖本仓库自编写的美术/制作技能。
+- 更新策略：以本目录为仓库内固定快照；更新时先比较上游 commit、技能目录差异、许可证与脚本，再做校验；不得覆盖仓库已有的美术/制作技能。
 
 ## 新增技能
 
