@@ -27,7 +27,11 @@
 - [能力矩阵与验收标准](./程序开发/小游戏开发工作室技能/能力矩阵与验收标准.md)：专业能力、阶段门禁和真实交付验收。
 - [体验驱动游戏规划与迭代管理](./程序开发/体验驱动游戏规划与迭代管理/SKILL.md)：从玩家体验反推核心支柱、功能、证据成熟度和可试玩迭代；L1-L4 不替代项目总进度。
 - [从零制作游戏全流程与 AI 简洁性约束](./程序开发/从零制作游戏全流程与AI简洁性约束.md)：从立项到长期运营的完整流程，以及反过度设计、反代码膨胀和按风险设计安全措施的硬规则。
-- [专业游戏技能库来源与中文调度索引](./程序开发/专业游戏技能库来源与中文调度索引.md)：已找回的 77 项跨引擎技能、24 项精选补充技能、AI 美术流水线、来源许可和按需调度方法。
+- [专业游戏技能库来源与中文调度索引](./程序开发/专业游戏技能库来源与中文调度索引.md)：已找回的 79 项跨引擎技能、24 项精选补充技能、AI 美术流水线、来源许可和按需调度方法。
+
+## 最新上游游戏开发技能（2026-12-02）
+- [awesome-gamedev-agent-skills 最新同步版](./外部专业技能库/awesome-gamedev-agent-skills/README.md)：79 项游戏开发技能及 Router，更新至上游提交 `93d39af`；新增 Unity 构建体积分析和游戏文档工作流，保留原始许可证与版本信息。
+- [AI 游戏美术流水线（自编写技能）](./外部专业技能库/ai-game-art-pipeline/SKILL.md)：与第三方技能库并列保留，负责风格一致性、素材生成、处理和运行时交付验收。
 
 ## 长期游戏研发与维护
 - [长期游戏研发方法论](./程序开发/长期游戏研发与维护/长期游戏研发方法论.md)：架构治理、持续迭代、数据驱动、测试、性能、内容和恢复。
@@ -70,7 +74,7 @@
 - [游戏资料库轻量质量检查](./tools/validate_game_repo.py)：仅用 Python 标准库检查全部技能元数据、README 技能数量和核心索引链接。
 - GitHub Actions 在 main 分支推送、拉取请求及手动触发时执行检查；不需要付费 API 或额外 Python 依赖。
 
-**当前仓库技能规模：219 份 SKILL.md。** 其中已精选导入 39 项通用 AI 编程工程原始技能（awesome-agent-skills 17、engineering-standards 7、Superpowers 8、GitHub Awesome Copilot 4、Everything Game Dev Code 3），并建立 1 项中文工程总规范。第三方技能默认 B 级，尚未在用户具体游戏项目完成 A/B 实测。
+**当前仓库技能规模：221 份 SKILL.md。** 其中已精选导入 39 项通用 AI 编程工程原始技能（awesome-agent-skills 17、engineering-standards 7、Superpowers 8、GitHub Awesome Copilot 4、Everything Game Dev Code 3），并建立 1 项中文工程总规范。第三方技能默认 B 级，尚未在用户具体游戏项目完成 A/B 实测。
 
 
 - [2D 蒙皮权重与动画组合技能](./外部专业技能库/open-game-skills/README.zh.md)：补齐 skin-weights、animation-graph、animation-blend、ik-foot-locking；包含网格构建、权重求解、泄漏/折痕检测、动作轨迹和导出验证。原始第三方代码默认不自动执行。
