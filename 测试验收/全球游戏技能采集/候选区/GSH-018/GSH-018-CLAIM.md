@@ -2,11 +2,11 @@
 
 ```yaml
 task_id: GSH-018
-status: CLAIMED
+status: SUBMITTED
 agent_id: GPT6-GSH-018-MULTI-AGENT-GAME-WORKFLOW-20261215
 claimed_at: 2026-12-15T14:55:39+08:00
-last_heartbeat_at: 2026-12-15T14:55:39+08:00
-lease_expires_at: 2026-12-16T14:55:39+08:00
+last_heartbeat_at: 2026-12-15T15:04:04+08:00
+lease_expires_at: null
 planned_delivery_at: 2026-12-15T18:00:00+08:00
 scope:
   domains:
@@ -42,3 +42,10 @@ delivery:
 - 已读取现有 gamedev-orchestrator 与体验驱动游戏规划技能；前者提供阶段/验收门禁，后者提供玩家体验到任务/迭代的规划，但均未形成完整多 Agent 协作协议。
 - 本任务会优先检查现有资源锁、任务 ID、文件所有权、分支隔离和交接能力，不把一般角色列表当成完整多 Agent 系统。
 - 不修改 main、正式技能目录或其他 Agent 文件。
+
+
+## 交付状态
+- submitted_at: 2026-12-15T15:04:04+08:00
+- 独立验收：等待中
+- 任务租约：已释放
+- 不自行标记 ACCEPTED 或 MERGED
