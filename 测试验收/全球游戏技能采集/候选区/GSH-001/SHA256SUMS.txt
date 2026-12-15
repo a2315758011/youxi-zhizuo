@@ -2,7 +2,7 @@ SHA-256 manifest for GSH-001 candidate handoff.
 Hash input: UTF-8 bytes of the exact committed file contents retrieved from the GSH-001 branch.
 Manifest does not include its own hash (self-reference avoided).
 
-fd022562db1cf2baf4eff9304330cc2f3fc652347fdec8a3feb8f30084448319  测试验收/全球游戏技能采集/候选区/GSH-001/00-任务认领.md
+3b837c2366ec3d7eee0f62f6b4f6e96e8e3386918cd65ad246cdc378e54d50be  测试验收/全球游戏技能采集/候选区/GSH-001/00-任务认领.md
 13a5a8c1d9085a83c4bb9febbe93702295cf7941b24562e553a7f192d9e37bcd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-agent-skills-spec-评估.md
 d13747e119abf85b579cb3f2d44ea406a8e71155b0e446e49aae826e5aa64798  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-anthropic-skill-creator-评估.md
 0eeec0c375eef11a7834b1bc95ec777f60a665507eefaa40bd5f1f4210dc21dd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-github-copilot-gh-skill-评估.md
