@@ -2,16 +2,16 @@ SHA-256 manifest for GSH-001 candidate handoff.
 Hash input: UTF-8 bytes of the exact committed file contents retrieved from the GSH-001 branch.
 Manifest does not include its own hash (self-reference avoided).
 
-3b837c2366ec3d7eee0f62f6b4f6e96e8e3386918cd65ad246cdc378e54d50be  测试验收/全球游戏技能采集/候选区/GSH-001/00-任务认领.md
-13a5a8c1d9085a83c4bb9febbe93702295cf7941b24562e553a7f192d9e37bcd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-agent-skills-spec-评估.md
-d13747e119abf85b579cb3f2d44ea406a8e71155b0e446e49aae826e5aa64798  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-anthropic-skill-creator-评估.md
-0eeec0c375eef11a7834b1bc95ec777f60a665507eefaa40bd5f1f4210dc21dd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-github-copilot-gh-skill-评估.md
-76c2b485cf81dff49e9e9b605dbb7b8201336ac9e6c7686decc1093e3cea96fd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-skills-legacy-评估.md
-f34328e31d51b439eaa4ff11620dd3ff46bc0d9d8d8b59b7242135d0445c9814  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-plugins-评估.md
-ddbcbfb40e2bbe2c84005a8b062788eccce3c385be4def7c90d1c00d9305cf42  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-game-studio-plugin-评估.md
-a203f7d3b5f95b64f2f72685dc6115743933b7d0d5d2c1f818c9447f9b2f2dd0  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-gemini-cli-skills-评估.md
-0e40f7abbf13059ebe51ce76a0a8d6d1218014f95a3b3b4bd449b27137de16f7  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-opencode-skills-评估.md
-a5c003b95ecfba90372100552b482f0ad1fbd3b3325815bc29a5a766f9f4b929  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-grok-build-skills-评估.md
-b72211b9aa592f4096d15f6f6a9064251f923a223b9f6e63352ed47b12c15ae1  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-codebuddy-workbuddy-skills-评估.md
-3cd440a4fa7343238cf2ac06b9f4f28b20b5bfd0d2f99cced5fc755891b61377  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-生态地图与兼容矩阵.md
-2f5f97d844163f7fdd74754f7021f2be93e28677851817e098eaa91de0713e2e  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
+125a312e4a8f81f0ac276870af5c2c83c7f83c1c519ce74cb9dcdfda3c9815c1  测试验收/全球游戏技能采集/候选区/GSH-001/00-任务认领.md
+5266f23518ef2cc21592c7d70e3c99f1e99c390b826a9a8bb4530e6b26e471f4  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-agent-skills-spec-评估.md
+417b108ecbb34377ae39bdea0b3248075b392c231d9880dd3034f5c6056eff5d  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-anthropic-skill-creator-评估.md
+b7c17324014c90f35c1925ce475123b2f9beebbe98a3f3c47b944c031f348e33  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-github-copilot-gh-skill-评估.md
+22f4c5823af6da434509ecce341b1f788ed21948d92db550f71e85e76f701a77  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-skills-legacy-评估.md
+6d60152402a7932c1b718e577edeed0f0a1d7cde74cafe0e2c1365aa4efc18f8  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-plugins-评估.md
+7599232e5b61e4cf52e4f8b9261ec1e39eeee78ffa3b17cb42f4c479b045cdee  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-game-studio-plugin-评估.md
+ad160b85c44394479f2548aca88fdb9096889724dfd9e0501f3f131ec1bd9ff8  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-gemini-cli-skills-评估.md
+c7f1b2588f17f3117c08742515f6fb774ab24895da629a5aee53905c435122df  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-opencode-skills-评估.md
+4e163b3d89175690a3b49403fd3a2e4ac4a7645e93f571728bd16db08f587f26  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-grok-build-skills-评估.md
+5841624a428eb1561d3789525c51ff7ef8a74d8b7028cab00e8b5047230a9cbd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-codebuddy-workbuddy-skills-评估.md
+614723362b8ebdb6bb113bbcfd536dae335aff18bf848c10afa7ce4ee89f4d02  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-生态地图与兼容矩阵.md
+f2635fa8c7a324519c07e4a8bda0d2f8707c4bf07473e46828ccb028207be6a7  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
