@@ -28,16 +28,16 @@ dependencies:
   - Optional companion skills: quest-narrative-coherence, game-economy-design, game-localization
   - Worldbuilding starter includes world-lore template from the upstream quest-narrative-coherence directory
 reviewed_files:
-  - skills/worldbuilding/SKILL.md
+  - skills/worldbuilding/SKILL.md.upstream
   - skills/worldbuilding/references/sources.md
   - skills/worldbuilding/templates/world-bible.md
   - skills/worldbuilding/templates/faction-bible.md
   - skills/worldbuilding/templates/location-template.md
-  - skills/story-structure-game/SKILL.md
+  - skills/story-structure-game/SKILL.md.upstream
   - skills/story-structure-game/references/sources.md
   - skills/story-structure-game/templates/branching-diagram.md
   - skills/story-structure-game/templates/story-beat-template.md
-  - skills/character-design-narrative/SKILL.md
+  - skills/character-design-narrative/SKILL.md.upstream
   - skills/character-design-narrative/references/sources.md
   - skills/character-design-narrative/templates/character-bible.md
   - skills/character-design-narrative/templates/dialogue-tree.md
