@@ -28,3 +28,11 @@ fe7e4862dbb0cb0b418fa0243b59c9714878ed417c94bae98c7d673590b833a2  测试验收/�
 74e876f20929a5bad6c89729ba6c73cd740f94a627cf1e53c58afcc5745840c0  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-skill-builder/template.md
 43288b4cf7fb53b75dd32a7c3f33403d7d243f29e793d9996a1ee21e301a8cad  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-tool-map/SKILL.md
 c55b393be08760c3c3363aae8ee9d217aa128b156e3b74e983f339789b3d0bd5  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
+dff8511087c8b7501ad619cbe10b70790c8807262f9f343162efbaa7b0bd8eaf  测试验收/全球游戏技能采集/候选区/GSH-004/00-任务认领.md
+f09757137593377c8d665ccb212d169f5978b298c699659a176dde00aad2c31e  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C001-epic-unreal-skills-评估.md
+4aaf7e0dcb3da970d01ad59103edffaaf1862519023dc1bab7fb98a5c6b186dd  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C002-ueagent-skills-评估.md
+c544650d6ffbba59794046f87b1510e19d91254f3119d49db3f68ffd22b5c7b8  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C003-vibeue-评估.md
+1fe0144647c2984723ec2051d35dc15bd87a9d2bb859abc6a83d0d5a02974f1d  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C004-db-lyon-ue-mcp-评估.md
+f081aa3e9f2584d2b245be89b38a0c8679f75f7509e686a965eac2a563777c91  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C005-enginewire-评估.md
+42869ce5144152d7be190e60b79064dd5a4b6002db1ca11776aed80386a90436  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C006-ueblueprintmcp-评估.md
+adbfb3c30d10429e916792ec062d21b2cfc4d8f8023b74f437a05305ca1ce0fa  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C007-soatori-unreal-mcp-skills-评估.md
