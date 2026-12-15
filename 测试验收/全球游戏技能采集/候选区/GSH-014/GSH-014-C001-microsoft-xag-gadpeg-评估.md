@@ -66,3 +66,43 @@
 - 建议路径：`程序开发/游戏无障碍审查/SKILL.md`
 - 采用方式：只采用原创的障碍审查流程和测试结构；不复制 XAG 原文、截图、GAWT 素材或 GADPEG PDF。将 XAG v3.2 作为 Xbox 平台参考，不设为所有游戏通用的强制阈值。
 - 理由：对现有 UI/输入技能有明确增量，但许可证未明确，且尚无用户工程实测。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C001
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: Microsoft Xbox Accessibility Guidelines / GADPEG / GAWT
+upstream:
+  repository: null
+  url: https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines
+  author: Microsoft Xbox Research Accessibility Team
+  default_branch: docs.xbox.com-current
+  commit_or_version: XAG v3.2; pages checked 2026-12-15
+  checked_at: 2026-12-15
+license:
+  type: UNKNOWN
+  file: no explicit content license found on reviewed pages
+  redistribution: UNKNOWN
+target:
+  engines: [engine-neutral guidance]
+  versions: [XAG v3.2]
+  platforms: [Xbox; general design references only]
+  agent_tools: [documentation reference; MGATS requires Xbox developer access]
+dependencies: []
+reviewed_files: [XAG overview, XAG 101, 102, 103, 104, 107, 112, 113, 117, 118, GADPEG, GAWT]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md, input-systems/SKILL.md, game-localization/SKILL.md]
+  overlap: PARTIAL
+  unique_delta: full-game accessibility criteria, sensory alternatives, photosensitivity and disability-barrier mapping
+recommendation: PARTIAL_ADAPT
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [No install or build executed; official documentation pages reviewed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/游戏无障碍审查/SKILL.md
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [content redistribution license, downloadable GADPEG/GAWT contents, MGATS access, user project tests]
+decision_reason: Create original audit workflow only; do not copy Microsoft text, images, PDFs or workshop assets.
+```
