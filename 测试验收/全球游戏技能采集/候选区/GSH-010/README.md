@@ -24,6 +24,10 @@
 - `upstream-snapshot/mattstruble-skills/`：game-narrative、level-design、原始 MIT LICENSE 和全部六个 references。
 - `SHA256SUMS.txt`：所有候选区交付文件的 SHA-256 清单 36 条（不包含清单自身）。
 
+## 候选文件命名
+
+上游 Skill 正文在候选区使用 `.upstream` 后缀，避免仓库校验器把候选快照计入正式技能数量。
+
 ## 保护边界
 
 只写入本任务独立候选区；未修改 main、正式技能目录、来源索引、任务矩阵或其他 Agent 文件。未在用户具体游戏工程实测，所有推荐最高 B 级。
