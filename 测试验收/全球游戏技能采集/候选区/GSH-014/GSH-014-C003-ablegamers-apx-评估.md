@@ -20,7 +20,7 @@ APX 是以玩家体验和障碍为中心的游戏无障碍设计模式语言。�
 1. “障碍优先”而非“诊断类别优先”的设计思路，可用于策划阶段发现跨玩家群体的共同阻碍。
 2. Access 与 Challenge 分层：先确保玩家能输入、接收信息，再考虑速度、记忆、精度、失败恢复、训练、跳过非核心挑战等玩法弹性。
 3. 模式页面包含设计问题、解决方向、设计驱动因素和商业游戏实例，可支持团队讨论。
-4. APX 由玩家反馈和研究形成；York 大学研究页面也记录了其研究背景：https://www.york.ac.uk/computer-science/about/news/2023/accessible-player-experience/
+4. APX 由玩家反馈形成；AbleGamers 官方 APX 总览进一步说明了其 22 个模式和 Access/Challenge 两类结构：https://ablegamers.org/our-programs/accessibility-unlocked/apx/
 
 ## E. 版本、平台与依赖
 - 目标：跨引擎游戏策划、UI、输入、音频、玩法设计和 QA。
@@ -35,6 +35,7 @@ APX 是以玩家体验和障碍为中心的游戏无障碍设计模式语言。�
 
 ## G. 实际阅读页面
 - APX overview：https://accessible.games/accessible-player-experiences/
+- AbleGamers APX summary：https://ablegamers.org/our-programs/accessibility-unlocked/apx/
 - Second Channel：https://accessible.games/accessible-player-experiences/access-patterns/second-channel/
 - Clear Text：https://accessible.games/accessible-player-experiences/access-patterns/clear-text/
 - Slow It Down：https://accessible.games/accessible-player-experiences/challenge-patterns/slow-it-down/
@@ -76,7 +77,7 @@ target:
   platforms: [all game genres]
   agent_tools: [design pattern reference]
 dependencies: []
-reviewed_files: [APX overview, Second Channel, Clear Text, Slow It Down, Total Recall]
+reviewed_files: [APX overview, AbleGamers APX summary, Second Channel, Clear Text, Slow It Down, Total Recall]
 duplicate_check:
   related_existing_paths: [game-ui-ux/SKILL.md, input-systems/SKILL.md, tutorial-design/SKILL.md]
   overlap: PARTIAL
