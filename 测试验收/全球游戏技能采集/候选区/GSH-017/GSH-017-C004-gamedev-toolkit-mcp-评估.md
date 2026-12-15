@@ -63,23 +63,25 @@ duplicate_check:
     - 程序开发/小游戏开发工作室技能/软件工具链清单.md
   overlap: HIGH
   unique_delta: "单一 toolkit.json 注册表驱动多 MCP server 的安装、客户端配置和健康探针；AGENTS.md 提供按工具域路由，game-asset-pipeline Skill 规定跨工具文件交接与 readiness 检查。"
-recommendation: REJECT
-quality_grade: C
+recommendation: REGISTER_ONLY
+quality_grade: B
 verification:
   commands:
     - "未执行 setup.ps1、setup.sh、install_vendored.py 或 verify_toolkit.py；这些脚本会安装依赖、构建、启动子进程并探测本机应用。"
   actual_output:
-    - "未运行本地测试或构建。仓库树未发现 tests/ 目录或 .github/workflows CI 工作流。"
-    - "已静态读取 verify_toolkit.py；它会调用 subprocess 执行安装/构建/测试和桥接探测，不能在未审阅全部子项目与本机依赖前盲目运行。"
+    - "上游 GitHub Actions CI 对 commit 8ae2a16be7aff9b7c151104f32986df553252d45：completed / success。"
+    - "CI workflow 覆盖 Ubuntu + Windows；Aseprite、rfxgen、FFmpeg 的单元测试与 MCP handshake；Godot MCP 的 npm build / handshake / GDScript 检查；vendored server 上游测试套件。"
+    - "FFmpeg smoke test 会安装真实 ffmpeg 并运行；Godot 的 headless integration test 脚本需要真实 Godot binary 和 project。Actions 汇总状态已核实，未取得逐条测试日志。"
+    - "本 Agent 未运行本地测试或构建；verify_toolkit.py/test_vendored.py 会调用 subprocess 执行安装/构建/测试和桥接探测，未在本机执行。"
   user_project_test: NOT_RUN
-proposed_path: "无；只保留本候选评估记录，不进入外部专业技能库或正式工具索引"
+proposed_path: "程序开发/专业游戏技能库来源与中文调度索引.md（多 MCP 工具链注册表/跨工具交接参考；只登记链接与 GPL 约束，不复制源码）"
 sha256_manifest: []
 unverified:
   - 组合仓库的各子工具与当前上游版本差异未逐一审查。
   - Windows/macOS/Linux 的整套安装和多服务并行运行未实测。
   - 根许可证 API 元数据与 toolkit.json/COPYRIGHT 的 SPDX 表述存在差异。
   - 用户工程与目标 MCP 客户端均未接入。
-decision_reason: "它展示了单一注册表、工具域路由和 readiness probe 的可复用设计，但整体为 GPL-3.0-or-later 且包含 GPL-3.0 Blockbench MCP、GPL rfxgen/FFmpeg，以及 MIT/Apache 组件；复制整个组合会带来许可证兼容与义务问题。它还包含 Obsidian 等非游戏工具、覆盖多个已由其他任务负责的引擎/资产领域，且未发现 CI 或 tests 目录。对当前仓库只记录为拒绝导入案例，不复制任何源码、Skill、脚本或许可证文件。"
+decision_reason: "它有完整的 toolkit.json 单一注册表、跨平台安装/配置生成、应用与 bridge readiness probe、跨工具 handoff Skill、上游漂移检查及 Ubuntu/Windows CI。独特价值值得登记；但整体 GPL-3.0-or-later，且包含 GPL-3.0 Blockbench MCP、GPL rfxgen/FFmpeg 与 MIT/Apache 组件。当前目标仓库的许可证兼容性未确认，不能整包复制或把子组件统一改标为 MIT。它还覆盖 Obsidian 等非游戏工具和多个由其他任务负责的引擎/资产领域，因此仅登记为架构参考，不导入源码或 Skill。"
 ~~~
 
 ## 能力概览
@@ -93,14 +95,14 @@ decision_reason: "它展示了单一注册表、工具域路由和 readiness pro
 - Agent 路由 Skill 规定 Aseprite、Blockbench、Audacity、Godot 的职责和文件交接边界。
 - 有 Windows setup.ps1 和 macOS/Linux setup.sh。
 
-## 拒绝原因
+## 不直接导入的原因
 
-1. 整体 GPL-3.0-or-later；其中 Blockbench MCP plugin 为 GPL-3.0，rfxgen 与 FFmpeg MCP 也是 GPL 系列；其他子项目保留 MIT/Apache 等原许可证。不能把整个组合拆出来当作 MIT 或无许可证 Skill。
+1. 整体 GPL-3.0-or-later；其中 Blockbench MCP plugin 为 GPL-3.0，rfxgen 与 FFmpeg MCP 也是 GPL 系列；其他子项目保留 MIT/Apache 等原许可证。不能把整个组合拆出来当作 MIT 或无许可证 Skill。目标仓库许可证兼容性未确认，因此不复制。
 2. GitHub API 的 license 元数据标 GPL-3.0，而 toolkit.json/COPYRIGHT 标 GPL-3.0-or-later；虽然两者都指向 GPLv3 系列，但 SPDX 表述需维护者确认。
 3. 仓库覆盖多个引擎和美术领域，和当前技能库的 Cocos、Unity MCP、AI Game Art Pipeline、DSH 插件开发等存在高语义重叠。
-4. 上游主提交日期为 2026-07-30，最后推送 2026-10-01；检索时未发现 tests/ 目录或 GitHub Actions workflow。
+4. 上游主提交日期为 2026-07-30，最后推送 2026-10-01；存在 Ubuntu/Windows CI 和多子项目测试，但最近提交距检索日已有一段时间。
 5. setup / verify 脚本会执行安装、构建、子进程和服务探测；未审阅全部子项目之前不能执行。
 
 ## 阅读与验证边界
 
-已实际阅读 README、toolkit.json、CREDITS、安装指南、AGENTS.md、三个核心 Skill、COPYRIGHT、Aseprite 子目录 LICENSE 和 verify_toolkit.py。没有运行任何 setup/verify 脚本，没有复制上游内容。C 级拒绝候选。
+已实际阅读 README、toolkit.json、CREDITS、安装指南、AGENTS.md、game-asset-pipeline / aseprite-godot-pipeline / blockbench-modeling 三个 Skill、COPYRIGHT、Aseprite 子目录 LICENSE、CI workflow、verify_toolkit.py 和 test_vendored.py。上游 Actions 对该 commit 显示成功；没有运行任何 setup/verify 脚本，没有复制上游内容。B 级登记候选。
