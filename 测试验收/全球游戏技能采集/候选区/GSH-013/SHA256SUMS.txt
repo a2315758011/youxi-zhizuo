@@ -5,5 +5,5 @@
 56a747584234c2113596d7fd05838d4a06dbcb4bbab6ba4d4a67f82fda33f854  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C003-forgewright-game-audio-engineer-评估.md
 17fda919114da465fa78584645248a83fc43f4d3a8618ce35039d9cdd06439e6  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C004-absolutelyskilled-game-audio-评估.md
 cef4cbe3c37a15c821e5f8a1fffd3f7a7e954ee40f096422800f2c2943cafbb6  测试验收/全球游戏技能采集/候选区/GSH-013/05-awesome-gamedev-agent-skills-上游差异.md
-a0e36a135bf524c4a4d8aa08cda73caead4255d998ab74602c8ef8d82e358f84  测试验收/全球游戏技能采集/候选区/GSH-013/交付摘要.md
+b9d73e5c61e532da36c1e2f55e432770e22cc216f0dd25c485e8b7d521c01df8  测试验收/全球游戏技能采集/候选区/GSH-013/交付摘要.md
 c5fd02a715324a30aa7fb565bf736092b547e4af67928c8b1a27c0acd2356621  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
