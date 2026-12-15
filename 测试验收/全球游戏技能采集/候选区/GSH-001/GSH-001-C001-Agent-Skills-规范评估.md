@@ -8,7 +8,7 @@ name: Agent Skills Specification and Governance
 upstream:
   repository: agentskills/agentskills
   url: https://github.com/agentskills/agentskills
-  author: Agent Skills Project (Linux Foundation project governance adopted 2026-11-04)
+  author: Agent Skills Project (GOVERNANCE.md adopted 2026-11-04; states planned establishment under LF Projects)
   default_branch: main
   commit_or_version: 83021e2be457a9b6679148719c1f6074f0ad975e
   checked_at: 2026-12-15
