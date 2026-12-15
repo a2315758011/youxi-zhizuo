@@ -1,11 +1,11 @@
 # SHA-256 manifest — GSH-001
 
-核验时间：2026-12-15T13:52:54+08:00
+核验时间：2026-12-15T13:55:55+08:00
 算法：SHA-256
 范围：本目录内除本清单自身外的全部交付文件。清单自身的哈希在交接消息中单独报告，避免自引用。
 
-052a5c6e6332e33379ee992283b18757ef594ddd5382bcbe50fae052212c1c9c  GSH-001-CLAIM.md
-15cc4dd33dcaf7b397037cb06b78d6c932f107e1088c759c951497b0da37cc20  GSH-001-生态地图与兼容矩阵.md
+b785dc3b5742f10ef89b2f51c1c27e0a974087d5b21fc6b366bb64aef2fb6a27  GSH-001-CLAIM.md
+bb870821c2e252a0faa93e00d4b9ad27c92224135eaa9a3a73f478473f9f68a7  GSH-001-生态地图与兼容矩阵.md
 e4ec4812aa3190922cb3e40df1a9757a6607d2306940bff84eda08f60ad0a5e3  GSH-001-C001-Agent-Skills-规范评估.md
 b87bb5457c311c0e427f99f9920f660ed1c0517dc6c1c6883764ed9bf02aa62d  GSH-001-C002-skills-ref-验证库评估.md
 f37164eae636cf8ad48c54538d41dfdc66714c2d2ca07e2986815aecf2be2a95  GSH-001-C003-vercel-skills-CLI评估.md
