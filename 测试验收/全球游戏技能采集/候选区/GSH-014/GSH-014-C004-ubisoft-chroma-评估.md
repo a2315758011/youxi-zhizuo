@@ -62,3 +62,43 @@
 - quality_grade: B（源码和许可证已审阅，运行未验证）
 - 建议路径：来源登记至 `程序开发/专业游戏技能库来源与中文调度索引.md` 的“工具参考”区域；本候选阶段不导入源代码或二进制。
 - 理由：有明确独特增量，但它是 Windows 桌面工具而非 Skill；仅在 Windows 游戏视觉验收需要实时色觉模拟时考虑安装，安装前先做独立运行和安全审查。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C004
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: Ubisoft Chroma
+upstream:
+  repository: ubisoft/Chroma
+  url: https://github.com/ubisoft/Chroma
+  author: Ubisoft
+  default_branch: main
+  commit_or_version: 713f0c34d6d816a414a0cd7acc14b18e0dac4ac6; release v1.0.0
+  checked_at: 2026-12-15
+license:
+  type: Apache-2.0
+  file: LICENSE; THIRDPARTYNOTICES.txt includes Color Oracle MIT
+  redistribution: CONDITIONAL
+target:
+  engines: [engine-neutral screen overlay]
+  versions: [v1.0.0]
+  platforms: [Windows 10/11 x64]
+  agent_tools: [desktop game QA]
+dependencies: [Visual Studio C++ toolchain for build, Windows Graphics Capture, Direct3D 11, DXGI, WinRT, GDI+, bundled binary dependencies]
+reviewed_files: [README.md, LICENSE, THIRDPARTYNOTICES.txt, source/UbiChroma.vcxproj, source/UbiChroma.sln, source/source/UbiChroma.cpp, source/source/SimpleCapture.cpp, source/source/App.cpp, source/headers/Helper.h, source/headers/SimpleCapture.h]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md, game-qa/SKILL.md]
+  overlap: PARTIAL
+  unique_delta: real-time color-vision simulation on a running game window without engine integration
+recommendation: REGISTER_ONLY
+quality_grade: B
+verification:
+  commands: []
+  actual_output: [source inspection only; no installer or build executed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#工具参考
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [binary dependency licenses, runtime compatibility, performance, HDR, fullscreen and anti-cheat interactions]
+decision_reason: This is a Windows desktop utility rather than a reusable Skill; register its source and license, do not vendor the software.
+```
