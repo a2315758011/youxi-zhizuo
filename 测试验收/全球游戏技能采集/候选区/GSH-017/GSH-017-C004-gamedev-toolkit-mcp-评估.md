@@ -52,6 +52,7 @@ reviewed_files:
   - .claude/skills/aseprite-godot-pipeline/SKILL.md
   - .claude/skills/blockbench-modeling/SKILL.md
   - COPYRIGHT
+  - LICENSE
   - servers/aseprite/LICENSE
   - servers/godot/LICENSE
   - servers/blockbench/LICENSE
