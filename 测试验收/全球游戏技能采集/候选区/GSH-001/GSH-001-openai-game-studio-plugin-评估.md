@@ -22,6 +22,8 @@
 - Sprite pipeline 有实际 Python 脚本：`normalize_sprite_strip.py`、`build_sprite_edit_canvas.py`、`render_sprite_preview_sheet.py`，依赖 Pillow。
 - 3D 资产流程偏向 GLB/glTF、压缩、LOD、Web 交付。
 
+**分发格式补充：** 该插件当前只含 `.codex-plugin/plugin.json`，没有根 `plugin.json`；OpenAI 当前插件文档把它定义为兼容 fallback，新插件应使用根目录 portable manifest。因此它不是新式可移植插件布局的示例。
+
 ## 4. 目标与依赖
 - 引擎：Phaser、Three.js、React Three Fiber；未明确精确版本。
 - 平台：浏览器桌面/移动端；不是原生 Cocos/Unity/Godot 游戏运行时技能。
