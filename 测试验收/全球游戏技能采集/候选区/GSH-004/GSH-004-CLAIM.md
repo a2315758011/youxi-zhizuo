@@ -2,11 +2,11 @@
 
 ```yaml
 task_id: GSH-004
-status: CLAIMED
+status: IN_PROGRESS
 agent_id: GPT6-GSH-004-UNREAL-20261215
 claimed_at: 2026-12-15T14:26:33+08:00
 lease_expires_at: 2026-12-16T14:26:33+08:00
-last_heartbeat_at: 2026-12-15T14:26:33+08:00
+last_heartbeat_at: 2026-12-15T14:30:09+08:00
 planned_delivery_at: 2026-12-15T18:30:00+08:00
 scope:
   repositories:
