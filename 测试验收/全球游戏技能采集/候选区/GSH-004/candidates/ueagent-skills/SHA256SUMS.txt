@@ -1,0 +1,13 @@
+SHA-256 manifest for the selected UEAgent Skills candidate package.
+Hash input: UTF-8 bytes of exact candidate-branch file contents.
+Includes original MIT LICENSE, source README, plugin descriptor, 3 selected Skills and Skill Builder template, and provenance.
+Manifest excludes itself.
+
+4d38ba1d46b5fe009df36c981e0da02c773882adb8f4bc605d84620fde5dc892  LICENSE
+3e88cd88ad2d0c956860291cd6208d6101109e0a3b466bf8e51b6e2161f53771  SOURCE-README.md
+544f7efee030838c8c73e27a1032787d1a4be0085d56796d7fb79cb97f0c63fa  SOURCE.md
+79a4d7dcca7e053bbff6448c02d015e88e4c2c40e2e5160c903c72ae7f58d174  UEAgent.uplugin
+476be499b750552a64d448a06a550430aca02346d450f136342d90a53271dd52  Resources/Skills/ueagent-project-audit/SKILL.md
+3f53fd7d7061fcabe36ad911c85fd0878de4a6b7b7155961747436483696afee  Resources/Skills/ueagent-skill-builder/SKILL.md
+b4abffa121e7a75e4ba176e112cb593696a54184c508515cc1aceeea85f821ff  Resources/Skills/ueagent-skill-builder/template.md
+dfd8dac628b7aec7a8f23272f2f7832b74ae9f72f1fba2e1f0e216e81236e71d  Resources/Skills/ueagent-tool-map/SKILL.md

@@ -1,0 +1,38 @@
+SHA-256 manifest for GSH-004 submission snapshot.
+Hash input: UTF-8 bytes of exact file contents at branch agent/gsh-004-gpt6-20261215.
+Includes all 32 files under 测试验收/全球游戏技能采集/候选区/GSH-004/ and the shared task-matrix snapshot.
+The manifest excludes itself. Subpackage SHA256SUMS.txt files are included and separately enumerate their source package contents.
+
+dff8511087c8b7501ad619cbe10b70790c8807262f9f343162efbaa7b0bd8eaf  测试验收/全球游戏技能采集/候选区/GSH-004/00-任务认领.md
+f09757137593377c8d665ccb212d169f5978b298c699659a176dde00aad2c31e  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C001-epic-unreal-skills-评估.md
+4aaf7e0dcb3da970d01ad59103edffaaf1862519023dc1bab7fb98a5c6b186dd  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C002-ueagent-skills-评估.md
+c544650d6ffbba59794046f87b1510e19d91254f3119d49db3f68ffd22b5c7b8  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C003-vibeue-评估.md
+1fe0144647c2984723ec2051d35dc15bd87a9d2bb859abc6a83d0d5a02974f1d  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C004-db-lyon-ue-mcp-评估.md
+f081aa3e9f2584d2b245be89b38a0c8679f75f7509e686a965eac2a563777c91  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C005-enginewire-评估.md
+42869ce5144152d7be190e60b79064dd5a4b6002db1ca11776aed80386a90436  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C006-ueblueprintmcp-评估.md
+adbfb3c30d10429e916792ec062d21b2cfc4d8f8023b74f437a05305ca1ce0fa  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C007-soatori-unreal-mcp-skills-评估.md
+fb0da998f9f895e5c23d16c597534c254c2b25fd669cabcda948749c6d0eabf0  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C008-edemaistre-unreal-expert-skills-评估.md
+9b5ab4adf22039bec33be0cb04006769e3b3d703f6310e9d6c0ba3f7ac3d0c10  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-成果交接报告.md
+761435b19b4ea8de12c060d6c8361f1df9e8c89608cf2ef60876c01f85cabac6  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-生态与版本矩阵.md
+216fdf58bf80c0dcd440f1eec5238c8cbd699b7f5cc16bb3b16068d905ab7466  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/.claude-plugin/plugin.json
+5b337be051359edcdec510103aee15f5f870efb38b6d42eecd685dc3582314a6  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/LICENSE
+c532d92d11a68fab461816a469366fd62a1c4d666d9de5b0ea34189bbd518680  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/SHA256SUMS.txt
+483693ad0e14d027525d25c3d3eb4883e774b2f8150013181f9625e2dd46b40e  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/SOURCE-README.md
+1e3fdb0a5b1240bf534b93ff237e05e989059eaa6eb50980b02b27653faf7dd8  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/SOURCE.md
+259124f0631b7d4b92e9e744003e8798b910c00dac201656b97906b3b5ebdc0c  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/hooks/hooks.json
+d3f1c871cd4edd5210ee2f448c403e1a441e569a14a1405d1a3f199c65651fdd  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/hooks/unreal-context.sh
+e9d050087f36de51f7eeef49adb0ba9ebc603b65f74f475bc53a6debfc1f7b1c  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/skills/create-toolset/SKILL.md
+7ef8b991a82f591c5776bb5fa167c2bc2269fd00338ed3e8534eacc551d038fa  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/skills/unreal-mcp/SKILL.md
+315cea8e54be42001f5afc2bd540daf0010f961e498049b22182590e086d4bfe  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/skills/unreal-mcp/references/operations.md
+b0d1a7f43cf916fd6dbe9f6dc25c4cabb42d4d55818b8c7ae6b50629f55ea7d8  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/skills/unreal-mcp/references/setup.md
+7a0af781c458c7d192d6b23c16b5737922dc482470e2e4ef617bcda80f435087  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/skills/unreal-skill/SKILL.md
+4d38ba1d46b5fe009df36c981e0da02c773882adb8f4bc605d84620fde5dc892  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/LICENSE
+3e88cd88ad2d0c956860291cd6208d6101109e0a3b466bf8e51b6e2161f53771  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/SOURCE-README.md
+544f7efee030838c8c73e27a1032787d1a4be0085d56796d7fb79cb97f0c63fa  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/SOURCE.md
+79a4d7dcca7e053bbff6448c02d015e88e4c2c40e2e5160c903c72ae7f58d174  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/UEAgent.uplugin
+d19a13f38331ed30b370e531e1f881d5db4c242245b122cd86bb1b1e4bbad4b4  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/SHA256SUMS.txt
+476be499b750552a64d448a06a550430aca02346d450f136342d90a53271dd52  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-project-audit/SKILL.md
+3f53fd7d7061fcabe36ad911c85fd0878de4a6b7b7155961747436483696afee  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-skill-builder/SKILL.md
+b4abffa121e7a75e4ba176e112cb593696a54184c508515cc1aceeea85f821ff  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-skill-builder/template.md
+dfd8dac628b7aec7a8f23272f2f7832b74ae9f72f1fba2e1f0e216e81236e71d  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/ueagent-skills/Resources/Skills/ueagent-tool-map/SKILL.md
+2fd040d4eae1ba2fcf5d61e2d77f2308047bbaf9460994c238b284fd89928b5f  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
