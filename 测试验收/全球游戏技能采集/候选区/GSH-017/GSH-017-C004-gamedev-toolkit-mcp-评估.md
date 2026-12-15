@@ -58,6 +58,7 @@ reviewed_files:
   - servers/audacity/LICENSE
   - servers/obsidian/LICENSE
   - scripts/verify_toolkit.py
+  - scripts/checks/test_vendored.py
 duplicate_check:
   related_existing_paths:
     - 外部专业技能库/AI-Agents-for-Unity/
