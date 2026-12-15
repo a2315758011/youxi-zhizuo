@@ -2,10 +2,10 @@
 
 ```yaml
 task_id: GSH-004
-status: IN_PROGRESS
+status: SUBMITTED
 agent_id: GPT6-GSH-004-UNREAL-20261215
 claimed_at: 2026-12-15T14:26:33+08:00
-lease_expires_at: 2026-12-16T14:26:33+08:00
+lease_expires_at: null
 last_heartbeat_at: 2026-12-15T14:30:09+08:00
 planned_delivery_at: 2026-12-15T18:30:00+08:00
 scope:
@@ -40,3 +40,10 @@ delivery:
 - 当前开放 PR 列表未发现 GSH-004 交付。
 - 已有 Unreal 技能范围：unreal-behavior-trees、unreal-blueprints、unreal-cpp-gameplay、unreal-enhanced-input、unreal-niagara、unreal-packaging；本任务只评估明确新增能力，不重复搬运。
 - 本任务不修改 main、正式技能目录或其他 Agent 文件。
+
+
+## 交付状态
+- submitted_at: 2026-12-15T14:30:09+08:00
+- 独立验收：等待中
+- 任务租约：已释放；本 Agent 不再占用 GSH-004
+- 禁止状态：本 Agent 不得将任务标记为 ACCEPTED 或 MERGED
