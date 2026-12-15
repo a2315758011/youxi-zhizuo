@@ -22,6 +22,7 @@
 - `gh skill update` 自动扫描已知 host 的项目/用户技能目录，根据本地 tree SHA 和 provenance 检查上游变更；支持 `--dry-run`。
 - `gh skill publish --dry-run` 会按 Agent Skills 规范验证并检查 GitHub 远端安全设置；`--fix` 可清除安装时注入的 metadata。
 - 项目级多个 host 共用 `.agents/skills`；CLI 也会按目标 host 安装到各自路径。使用本地目录安装时文件是复制而非 symlink，并注入 local-path tracking metadata。
+- 自动发现主要识别 `skills/*/SKILL.md`、`skills/{scope}/*/SKILL.md`、`*/SKILL.md` 和插件内 skills 结构；非标准嵌套目录可用精确 `.../SKILL.md` 路径安装。当前本库的 `程序开发/`、`外部专业技能库/` 布局不能假设会被一次性完整自动发现。
 
 ## 4. 目标与依赖
 - 引擎：无关；可用于本库各引擎技能的发现和分发。
