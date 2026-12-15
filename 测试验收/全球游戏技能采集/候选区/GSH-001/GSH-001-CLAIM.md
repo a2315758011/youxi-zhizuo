@@ -1,24 +1,25 @@
-# GSH-001 任务认领记录
+# GSH-001 任务认领与交接记录
 
 ```yaml
 task_id: GSH-001
-status: CLAIMED
+status: SUBMITTED
 agent_id: GPT6-GSH-001-AGENT-SKILLS-ECOSYSTEM-20261215
 claimed_at: 2026-12-15T13:50:00+08:00
-lease_expires_at: 2026-12-16T13:50:00+08:00
-last_heartbeat_at: 2026-12-15T13:50:00+08:00
+last_heartbeat_at: 2026-12-15T13:52:54+08:00
+released_at: 2026-12-15T13:52:54+08:00
 planned_delivery_at: 2026-12-15T18:00:00+08:00
 scope:
   repositories:
     - agentskills/agentskills
-    - anthropics/skills (format and ecosystem compatibility only; no game skill body collection)
-    - github/awesome-copilot (format and ecosystem compatibility only)
-    - openai/codex (official skill support documentation only)
+    - vercel-labs/skills
+    - openai/skills
+    - anthropics/skills (compatibility documentation only)
+    - github/awesome-copilot (compatibility documentation only)
   directories_or_topics:
-    - Agent Skills open specification and metadata/frontmatter requirements
-    - Claude Code, GitHub Copilot, OpenAI Codex skill discovery/loading compatibility
-    - directory layout, references/scripts/assets packaging, tool-specific constraints
-    - compatibility matrix and actionable ecosystem gaps for this repository
+    - Agent Skills open specification and governance
+    - Claude Code, GitHub Copilot, OpenAI Codex, CodeBuddy, Gemini CLI, Cline compatibility
+    - frontmatter, directories, progressive disclosure, tool-specific extensions
+    - cross-agent installation, validation, and repository gaps
   excluded:
     - importing game skill bodies already present in this repository
     - engine-specific collection assigned to GSH-002 through GSH-008
@@ -30,8 +31,16 @@ delivery:
   expected_files:
     - GSH-001-CLAIM.md
     - GSH-001-生态地图与兼容矩阵.md
-    - GSH-001-C001-候选评估.md (if a qualifying candidate is found)
+    - GSH-001-C001-Agent-Skills-规范评估.md
+    - GSH-001-C002-skills-ref-验证库评估.md
+    - GSH-001-C003-vercel-skills-CLI评估.md
+    - GSH-001-C004-OpenAI旧版skill-creator评估.md
     - SHA256SUMS.txt
+handoff_to: coordinator / independent acceptance agent
+remaining_work:
+  - independent review and acceptance
+  - optional GSH-021 validator implementation
+  - optional GSH-022 isolated skills CLI pilot
 ```
 
 ## 任务边界
@@ -40,14 +49,35 @@ delivery:
 
 ## 认领前检查
 
-- 任务分工矩阵：GSH-001 至 GSH-020 标记 OPEN。
-- 远程分支搜索：未发现 GSH 认领分支。
-- GitHub 文件搜索：未发现 GSH-001 认领记录。
-- GitHub Open Issues 搜索：未发现 GSH 任务认领记录。
-- 任务候选区目录：远程路径尚不存在（GitHub API 404）。
+- 任务分工矩阵：认领前 GSH-001 至 GSH-020 标记 OPEN。
+- 远程分支搜索：认领前未发现 GSH 认领分支。
+- GitHub 文件搜索：认领前未发现 GSH-001 认领记录。
+- GitHub Open Issues 搜索：认领前未发现 GSH 任务认领记录。
+- 任务候选区目录：认领前远程路径尚不存在（GitHub API 404）。
 - 当前 main HEAD：13720441cea37529bd61e9e0b36ca05acf8f53f3。
-- 独立分支已创建；不修改 main。
+- 独立分支已创建；未修改 main。
 
-## 交付要求
+## 交付摘要
 
-成果进入本任务独立目录，保持证据链接、核验日期、已读文件、许可证判断、未验证事项与文件 SHA-256。独立验收前状态不得超过 SUBMITTED。
+- 候选 4 项：PARTIAL_ADAPT 1、REGISTER_ONLY 2、REJECT 1。
+- 建议导入完整游戏 Skill：0。
+- 重复：0；待核验：0（文档审阅范围已完成，运行时仍未验证）。
+- 新增游戏 SKILL.md：0。
+- 用户游戏工程实测：未执行。
+- 仓库本地验证脚本：未执行；当前使用远程候选分支，没有本地仓库工作副本。
+- 所有候选文件与生态地图均在本任务独立目录；SHA-256 见同目录 SHA256SUMS.txt。
+- 本分支不直接合并；等待独立验收。
+
+## D. 认领释放声明
+
+```yaml
+task_id: GSH-001
+agent_id: GPT6-GSH-001-AGENT-SKILLS-ECOSYSTEM-20261215
+status: SUBMITTED
+released_at: 2026-12-15T13:52:54+08:00
+delivery_location: agent/gsh-001-agent-skills-ecosystem-20261215:测试验收/全球游戏技能采集/候选区/GSH-001/
+remaining_work:
+  - independent acceptance
+  - optional GSH-021 and GSH-022 follow-up tasks
+handoff_to: coordinator / independent acceptance agent
+```
