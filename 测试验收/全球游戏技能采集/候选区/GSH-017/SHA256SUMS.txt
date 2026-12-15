@@ -2,7 +2,7 @@ ba2d0fc69f096a279ba82a481c0bbd27e1ea5513405ab171fa7bab4f639b3f2e  00-任务认�
 9853d170e7949e98d84c0d1957530277dbc16a0eb2baedee2443de77df120db3  GSH-017-C001-gamedev-mcp-server-评估.md
 f3ebb921b317187f1960480ee299e220d41b06915786e3b7cab29224085fed01  GSH-017-C002-aseprite-mcp-评估.md
 896856b0dee45fc177bfdd1e03f8afa758587c50c56de972a30aa7cf19368e71  GSH-017-C003-blender-asset-mcp-评估.md
-1f196877af9d31a172cb7b614d37d368fa948c44d9eeaa379cf2630e3acf5581  GSH-017-C004-gamedev-toolkit-mcp-评估.md
+db32eb1eb1c80d8d84b07db1237a7963315efb95754dc008b5271aaeb0e92027  GSH-017-C004-gamedev-toolkit-mcp-评估.md
 faa3b28180e05c0b28724ad301e9786b80149154231f02aad192af31df2d6690  GSH-017-候选评估汇总.md
 
 # SHA-256 of all deliverable files except this manifest itself.
