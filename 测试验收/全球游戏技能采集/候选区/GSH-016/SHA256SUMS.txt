@@ -1,6 +1,6 @@
 0d47ae995a03e587a77417ef8ff549d0bff1f144481c314fc022a7633be45af7  00-任务认领.md
-e3e1702670c9c109eec63b62c39eef1d460f215f1a6100100514e89fcfaeda88  GSH-016-C001-capframex-mcp-performance-评估.md
-0df6c0ea94e9dced39b87038e45586a0b1e3d42d5098ba1b696573eea097a3ba  GSH-016-C002-sentry-crash-symbolication-评估.md
+1ec0f45513d19d2475a72503ad6a55240705bc9c106242e7cdebe287d08ac97c  GSH-016-C001-capframex-mcp-performance-评估.md
+ae9ebfb9690db9931bd613168c9a54979601f8d696c42f5d48ad32e36f027745  GSH-016-C002-sentry-crash-symbolication-评估.md
 00f791df4bbc60f58a204531e8d3fd6dc761c6b4a66d8bb33aec3937324535b3  game-release-performance-crash-evidence.skill-draft.md
 74de412b69c09c24901bd841d91d0816d370ecb7c85c5f038157dfb4e66b0ccd  GSH-016-候选评估汇总.md
 
