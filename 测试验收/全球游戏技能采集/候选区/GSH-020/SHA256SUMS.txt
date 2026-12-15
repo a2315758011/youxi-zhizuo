@@ -1,0 +1,5 @@
+3aa69078efe580df24510f4ea618adca8d13e3ef15a85f298b2970a77c9c7ee1  00-任务认领.md
+c97cb2debfe393f969bf2c48a4a57fefff60f024e58ff2f6b9ade797cd7f8b2e  GSH-020-总库独立审计报告.md
+f5e31561f071bd3b2fbdab727cdf65adc15bd033b9de71a0a2050ba6ae20229c  GSH-020-整改与缺口待办.md
+
+# SHA-256 of all deliverable files except this manifest itself.
