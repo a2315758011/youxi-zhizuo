@@ -3,7 +3,7 @@
 - **结论：REJECT**
 - **质量等级：C**
 - **来源：** https://github.com/edemaistre/unreal-expert-skills
-- **固定版本：** commit `4ef81d`（main，2026-10-22）
+- **固定版本：** commit `4ef81d118962342463f2f21ae015610737fcc49b`（main，2026-10-22）
 - **许可证：** 未提供 LICENSE，GitHub license metadata 为 null；不复制/再分发。
 
 ## 1. 解决的真实问题
