@@ -66,3 +66,43 @@ CI workflow 声明在 Node 18/20/22 上运行 typecheck、test、build、build:w
 - quality_grade: B（内容、测试结构、版本、许可证和依赖已审阅；未运行）
 - 建议路径：来源登记至 `程序开发/专业游戏技能库来源与中文调度索引.md` 的“工具参考”区域。
 - 理由：作为可选开发工具有真实增量，但当前没有理由向所有项目增加 npm 依赖。若某个游戏项目需要调色板 CI 检查，再单独建立受控依赖和回归测试。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C005
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: dichroma
+upstream:
+  repository: didrod205/dichroma
+  url: https://github.com/didrod205/dichroma
+  author: didrod205
+  default_branch: main
+  commit_or_version: v0.2.0; commit b8cd41422a84e4594699519a8bbb81235e762095
+  checked_at: 2026-12-15
+license:
+  type: MIT
+  file: LICENSE
+  redistribution: ALLOWED
+target:
+  engines: [engine-neutral]
+  versions: [npm 0.2.0; Node >=18]
+  platforms: [browser, Node, Deno, Bun]
+  agent_tools: [CLI, TypeScript library, local web app]
+dependencies: [zero runtime dependencies; dev dependencies TypeScript, tsup, Vite, Vitest]
+reviewed_files: [README.md, LICENSE, package.json, src/index.ts, src/distinguish.ts, src/matrices.ts, test/dichroma.test.ts, test/distinguish.test.ts, .github/workflows/ci.yml]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md]
+  overlap: PARTIAL
+  unique_delta: local 8-type simulation, ΔE palette audit, CLI nonzero exit for CI guard
+recommendation: REGISTER_ONLY
+quality_grade: B
+verification:
+  commands: []
+  actual_output: [source and tests reviewed; npm install/test/build not executed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#工具参考
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [npm install, test results, CLI on Windows, threshold calibration, player validation]
+decision_reason: Useful optional tool but not a skill; do not add dependency without a concrete project need.
+```
