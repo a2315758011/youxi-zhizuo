@@ -52,3 +52,43 @@ APX 是以玩家体验和障碍为中心的游戏无障碍设计模式语言。�
 - quality_grade: C（来源真实、方法有价值，但官网明确保留版权/商标权，不能复制原文；本轮只审阅代表性页面）
 - 建议路径：来源登记至 `程序开发/专业游戏技能库来源与中文调度索引.md` 的“已评估参考来源”区域。
 - 理由：其“障碍优先 + Access/Challenge”方法适合融入本仓库自研无障碍审查流程，但不得把 APX 模式卡片或名称体系复制成第三方技能。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C003
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: AbleGamers Accessible Player Experiences (APX)
+upstream:
+  repository: null
+  url: https://accessible.games/accessible-player-experiences/
+  author: The AbleGamers Foundation
+  default_branch: website-current
+  commit_or_version: 22 design patterns; page footer copyright 2022
+  checked_at: 2026-12-15
+license:
+  type: All Rights Reserved (copyright/trademark notice)
+  file: official site footer
+  redistribution: NOT_ALLOWED
+target:
+  engines: [engine-neutral]
+  versions: [current website]
+  platforms: [all game genres]
+  agent_tools: [design pattern reference]
+dependencies: []
+reviewed_files: [APX overview, Second Channel, Clear Text, Slow It Down, Total Recall]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md, input-systems/SKILL.md, tutorial-design/SKILL.md]
+  overlap: PARTIAL
+  unique_delta: barrier-first design and Access/Challenge separation
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [APX overview and four pattern pages reviewed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#已评估参考来源
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [complete review of all 22 patterns, card/training license, player validation]
+decision_reason: Valuable conceptual method, but the official site reserves copyright and trademarks; do not reproduce patterns or card assets.
+```
