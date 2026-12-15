@@ -1,0 +1,10 @@
+7c89123424c62168551374e7cf07f167d9c1e05d95d7145d5cb2b6f8c8ab1335  00-任务认领.md
+ab551625e8b87f4db2730d052871669840e5e23f19529465e3209067a592bc20  GSH-018-C001-tencent-game-creation-agents-评估.md
+dee049dc53a5a456ee7b3fe018edfa2f20d8fcf4bcb99416bf71df203a034009  GSH-018-C002-buildersgate-协作MCP评估.md
+96d93450e6648c51799d985df932111ab5b98b731a4a6076b805ac12da25f130  GSH-018-C003-codex-game-development-workflow-评估.md
+37c25bdb641112c45157577eccb029fab0563bc3a65baa7fb528663bf95fb44c  GSH-018-C004-vibegame-评估.md
+1ea37f8a660aba5a55429e69bbb5fae7d42bec514984ff05a36d3e0ac15e0570  GSH-018-C005-kiro-multi-agent-game-studio-评估.md
+2d738b9c9eea93c9fc0a5efa725bf7d1c3c0a281002114a5a4f6478e63018255  multi-agent-game-production-coordination.skill-draft.md
+0b413a03f3dc10e2d6ee03b0b11f42b9ad29530d962fbf6d3d580c03d2ae9b2d  GSH-018-候选评估汇总.md
+
+# SHA-256 of all deliverable files except this manifest itself.
