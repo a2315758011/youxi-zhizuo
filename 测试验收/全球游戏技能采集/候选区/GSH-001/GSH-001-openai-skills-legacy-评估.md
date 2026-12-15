@@ -28,7 +28,7 @@
 ## 5. 实际阅读文件
 - 根目录 `README.md`
 - 根目录递归树和各技能许可证文件清单
-- 官方当前 Build Skills 文档：https://learn.chatgpt.com/docs/build-skills
+- 官方当前 Build Skills 文档：https://developers.openai.com/codex/skills
 - 官方 Plugin packaging 文档：https://developers.openai.com/plugins/build/plugins
 
 ## 6. 测试与证据
