@@ -77,7 +77,7 @@ target:
 dependencies: [browser; Pro one-time purchase listed at USD 9.99]
 reviewed_files: [Access Pass listing, Access Pass Pro listing]
 duplicate_check:
-  related_existing_paths: [game-ui-ux/SKILL.md; dichroma source reference]
+  related_existing_paths: [game-ui-ux/SKILL.md]
   overlap: PARTIAL
   unique_delta: combined screenshot CVD/contrast/photosensitivity scan and report
 recommendation: REGISTER_ONLY
