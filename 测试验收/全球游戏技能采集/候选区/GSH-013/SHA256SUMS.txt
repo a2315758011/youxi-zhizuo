@@ -1,0 +1,9 @@
+# SHA-256 (UTF-8 file contents); manifest excludes itself.
+02d4035ad20ed8427bba63fd5332f6103a20cb4daf1db68ad02e8836e2cf1bea  测试验收/全球游戏技能采集/候选区/GSH-013/00-任务认领.md
+451a7331c26095d3397907e590bd27d55a4f19d724cc13bc12351594a465f60b  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C001-maneki-vfx-评估.md
+6362c8727eb04193044fd67fc9e27bf4acff4e8a29935144ca2253f90421c563  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C002-forgewright-game-asset-vfx-评估.md
+56a747584234c2113596d7fd05838d4a06dbcb4bbab6ba4d4a67f82fda33f854  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C003-forgewright-game-audio-engineer-评估.md
+17fda919114da465fa78584645248a83fc43f4d3a8618ce35039d9cdd06439e6  测试验收/全球游戏技能采集/候选区/GSH-013/GSH-013-C004-absolutelyskilled-game-audio-评估.md
+cef4cbe3c37a15c821e5f8a1fffd3f7a7e954ee40f096422800f2c2943cafbb6  测试验收/全球游戏技能采集/候选区/GSH-013/05-awesome-gamedev-agent-skills-上游差异.md
+a0e36a135bf524c4a4d8aa08cda73caead4255d998ab74602c8ef8d82e358f84  测试验收/全球游戏技能采集/候选区/GSH-013/交付摘要.md
+c5fd02a715324a30aa7fb565bf736092b547e4af67928c8b1a27c0acd2356621  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
