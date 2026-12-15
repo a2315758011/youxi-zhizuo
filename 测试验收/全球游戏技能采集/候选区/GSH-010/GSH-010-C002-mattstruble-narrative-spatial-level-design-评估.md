@@ -27,12 +27,12 @@ dependencies:
   - No runtime packages or external services
   - Requires project-specific story/level documents and playtest feedback for full use
 reviewed_files:
-  - game-narrative/SKILL.md
+  - game-narrative/SKILL.md.upstream
   - game-narrative/references/deduction-mechanics.md
   - game-narrative/references/dialogue-and-coherence.md
   - game-narrative/references/npc-agency.md
   - game-narrative/references/player-imagination.md
-  - level-design/SKILL.md
+  - level-design/SKILL.md.upstream
   - level-design/references/encounter-design.md
   - level-design/references/spatial-choice.md
   - README.md
