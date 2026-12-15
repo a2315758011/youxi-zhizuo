@@ -51,4 +51,4 @@
 - Pillow 版本兼容和图片边界条件。
 - Playwright/SpectorJS 的真实项目效果。
 - 插件 MIT 声明缺少对应 LICENSE/NOTICE 文件的问题。
-- 该插件最近一次路径提交早于当前仓库最新提交，维护频率需持续观察。
+- 该路径最近一次提交为 2026-06-08（commit `cd0fccd4ed62dded584c16246685b232d7bfe7f6`），内容是 172 个插件的统一 patch-version/category 更新；此前 2026-04-21 的校验修复为 9 个技能补齐 `agents/openai.yaml`。因此 0.1.2 不代表 2026-12 的新功能版本，维护频率需持续观察。
