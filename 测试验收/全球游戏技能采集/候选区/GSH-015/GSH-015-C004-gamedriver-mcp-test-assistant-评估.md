@@ -50,3 +50,43 @@ GameDriver 是商业游戏自动化测试平台。Test Assistant 可记录/生�
 - quality_grade: C
 - 建议路径：`程序开发/专业游戏技能库来源与中文调度索引.md` 的 Commercial Game QA / MCP 工具区域。
 - 理由：MCP + 运行时对象树是独特增量，但需商业授权、依赖特定引擎 Agent，且没有公开源代码/许可可导入；用户当前项目兼容性未验证。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-015-C004
+task_id: GSH-015
+agent_id: GPT6-GSH015-GAME-QA-20261215
+name: GameDriver Test Assistant / MCP
+upstream:
+  repository: null
+  url: https://gamedriver.io/
+  author: GameDriver
+  default_branch: commercial product
+  commit_or_version: 2026.08.2 documentation
+  checked_at: 2026-12-15
+license:
+  type: proprietary commercial license
+  file: not publicly available
+  redistribution: NOT_ALLOWED
+target:
+  engines: [Unity 2022.2-6.4, Unreal 5.1-5.8]
+  versions: [vendor availability matrix]
+  platforms: [Windows, macOS]
+  agent_tools: [MCP; official examples Claude Desktop/Claude Code]
+dependencies: [.NET 8 Runtime, GameDriver Agent/plugin, license file]
+reviewed_files: [Test Assistant docs, MCP server guide, MCP tools list, 2026.08 release notes, availability matrix, Unity/Unreal CI docs]
+duplicate_check:
+  related_existing_paths: [game-qa, gameplay-harness, gamedev-game-testing]
+  overlap: PARTIAL
+  unique_delta: engine object tree/API inspection and NUnit generation through MCP
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [Official documentation and version matrix reviewed; no source or runnable test]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#Commercial-Game-QA
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [license price, non-Claude MCP client compatibility, runtime reliability, hardware coverage]
+decision_reason: Commercial, engine-agent dependent and no public source or redistributable skill.
+```
