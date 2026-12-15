@@ -10,7 +10,7 @@ upstream:
   url: https://github.com/tomyud1/godot-mcp
   author: tomyud1
   default_branch: main
-  commit_or_version: 2c1f300f2a0d5a6a8b0c5f6e... (main snapshot); package/changelog 0.6.1; latest GitHub release tag v0.6.0
+  commit_or_version: 2c1f30088437d9d842eb6b32069f93b979e718ec (main snapshot); package/changelog 0.6.1; latest GitHub release tag v0.6.0
   checked_at: 2026-12-15
 license:
   type: MIT
