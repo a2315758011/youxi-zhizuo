@@ -21,7 +21,7 @@
 - engine/version: Bevy 0.20.x。
 - platforms: Bevy 目标平台；SystemInformationDiagnosticsPlugin 官方支持 Linux、Windows、Android、macOS；不支持 bevy/dynamic 组合。
 - tools: Rust / Cargo / Bevy。
-- dependencies: 基础日志与帧时间诊断使用 Bevy 内置模块；SystemInformationDiagnosticsPlugin 仅在 sysinfo_plugin feature 下可用。
+- dependencies: 基础日志与帧时间诊断使用 Bevy 内置模块；SystemInformationDiagnosticsPlugin 由 sysinfo_plugin feature 门控。Bevy 0.20.1 顶层默认 profile 通过 default_platform 启用它；使用 default-features=false 或直接依赖 bevy_diagnostic 时需显式启用。
 - network/paid: 无付费或运行时网络依赖。
 
 ## 实际审阅文件
@@ -33,7 +33,7 @@ skills/bevy-debugging-profiling/SKILL.md、其 references/ecs-ownership.md、上
 - unique_delta: Bevy 专属日志与诊断插件、诊断路径及自定义测量 API。
 
 ## 发现的问题与本地修正
-上游示例直接导入 SystemInformationDiagnosticsPlugin，却未说明该类型仅在 sysinfo_plugin Cargo feature 下导出。官方 docs.rs 0.20 API 已确认 feature gate。本候选适配稿增加 Cargo.toml 特性说明，并说明不启用该特性时应移除系统信息插件及其 import；上游原文另存为 SKILL.md.upstream。
+上游示例直接导入 SystemInformationDiagnosticsPlugin，却未说明 sysinfo_plugin feature gate。官方文档确认该类型受此 feature 控制；但 Bevy 0.20.1 顶层默认 profile 已通过 default_platform 启用它。只有 default-features=false 或直接使用 bevy_diagnostic 的配置需要显式启用。本候选适配稿补充这一条件，并说明缺少 feature 时移除插件及 import；上游原文另存为 SKILL.md.upstream。
 
 ## 验证
 未运行 Cargo、未在用户工程编译。API 核验来源：https://docs.rs/bevy_diagnostic/latest/bevy_diagnostic/struct.SystemInformationDiagnosticsPlugin.html 与 https://docs.rs/bevy_diagnostic/latest/bevy_diagnostic/struct.Diagnostics.html。上游示例和官方文档均不是用户项目测试。
