@@ -58,7 +58,7 @@ verification:
     - Read the CI workflow and all game-state-sync boilerplate modules
   actual_output:
     - latest commit 2026-12-09; MIT
-    - Actions workflow completed success for this commit
+    - Actions workflow `skills` completed success for exact head SHA `04cfec4986166886d2970efe335e7ba0517de4bd`; check run `check` also completed success
     - workflow runs skill lint tests, final skill lint and TypeScript typecheck; it does not run game-state-sync runtime unit tests
     - no game-state-sync-specific unit-test directory or test files found in the source tree
     - skill includes 4 TypeScript modules, 1 strategy template and 2 references
