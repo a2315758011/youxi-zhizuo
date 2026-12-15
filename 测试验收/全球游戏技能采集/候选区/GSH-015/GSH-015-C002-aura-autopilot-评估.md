@@ -62,3 +62,43 @@
 - quality_grade: C
 - 建议路径：`程序开发/专业游戏技能库来源与中文调度索引.md` 的 Agentic QA / MCP 工具参考区域。
 - 理由：技术方向有增量，但数据共享默认开启、服务端记忆同步、当前 CI 有一个失败项，且未发现 Cocos/Phaser 适配；不建议直接安装或将其作为默认 QA 执行器。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-015-C002
+task_id: GSH-015
+agent_id: GPT6-GSH015-GAME-QA-20261215
+name: RamenVR Aura Autopilot
+upstream:
+  repository: ramenvr/autopilot
+  url: https://github.com/ramenvr/autopilot
+  author: RamenVR
+  default_branch: main
+  commit_or_version: d07df26f3f59e360f53411f2ae4368c02e6deb58; latest release v1.0.0-c84203c
+  checked_at: 2026-12-15
+license:
+  type: Apache-2.0
+  file: LICENSE
+  redistribution: CONDITIONAL
+target:
+  engines: [Godot, Unity, Unreal, Roblox]
+  versions: [current plugin versions; verify engine compatibility]
+  platforms: [editor/runtime; platform-specific plugins]
+  agent_tools: [MCP; Claude Code; Codex]
+dependencies: [engine plugin, MCP client, Aura account or model/API credentials, model service]
+reviewed_files: [README.md, LICENSE, Autopilot SKILL.md, runtime.py, aura_memory.py, training.py, Godot README, playtest.gd, prefs.gd, CI workflow, Godot CI test]
+duplicate_check:
+  related_existing_paths: [game-qa, gameplay-harness, gameplay-validation]
+  overlap: PARTIAL
+  unique_delta: engine-aware MCP interaction and persistent agent memory/training loop
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [Upstream CI mostly passed; MacOS 26 Python 3.12 had 1 failed, 1162 passed, 24 skipped]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#Agentic-QA
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [data sharing after opt-out, Aura memory sync policy, user Cocos/Phaser compatibility, API cost]
+decision_reason: Data sharing defaults on, one CI test currently fails, and no Cocos/Phaser adapter was found.
+```
