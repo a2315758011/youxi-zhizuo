@@ -19,11 +19,12 @@ Load this when a running app should print logs or record frame time, entity coun
 
 ## Cargo feature requirement (Bevy 0.20)
 
-> Local adaptation: SystemInformationDiagnosticsPlugin is available only when the Bevy sysinfo_plugin feature is enabled. If the feature is not enabled, remove its import and plugin entry; frame-time and entity-count diagnostics remain independently usable.
+> Local adaptation: SystemInformationDiagnosticsPlugin is gated by sysinfo_plugin. Bevy 0.20.1's top-level default profile enables it through default_platform; projects using default-features = false or bevy_diagnostic directly must enable it explicitly. If unavailable, remove its import and plugin entry; frame-time and entity-count diagnostics remain independently usable.
 
 ```toml
 [dependencies]
-bevy = { version = "0.20", features = ["sysinfo_plugin"] }
+# Merge this feature into your existing feature set when using default-features = false.
+bevy = { version = "0.20", default-features = false, features = ["sysinfo_plugin"] }
 ```
 
 ## Examples
