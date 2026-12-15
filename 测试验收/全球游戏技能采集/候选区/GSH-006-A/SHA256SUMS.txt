@@ -38,5 +38,5 @@ cc5db6450ee4ae3dddeba87f7abab40b2238d8459838703f59f87ca88fb0b622  测试验收/�
 e6fa5922a97f2c41119c006d4b2068b67c539e7223b7273f783526dbdc03cb3c  测试验收/全球游戏技能采集/候选区/GSH-006-A/00-任务认领.md
 cc581ce585cdef2e1840083a56fca0f197003ae37c65a732a44e83cc681b231f  测试验收/全球游戏技能采集/候选区/GSH-006-A/SOURCE-NOTES.md
 ef85610fb28ca39d7a5ff56bb524e1d0c82d474381b9c728536d79a3ad63aa1b  测试验收/全球游戏技能采集/候选区/GSH-006-A/GSH-006-A-C001-phaser4-official-skills-4.3.0-评估.md
-d3736cb55d85b7f24add8ec45144bf54ccf4c1818b0dafb0358baa6186fb96d4  测试验收/全球游戏技能采集/候选区/GSH-006-A/交付摘要.md
+984fd81f2db96ff4330bcf54c20040d5f1bbeae663908167ed4618d49491efb7  测试验收/全球游戏技能采集/候选区/GSH-006-A/交付摘要.md
 8ca625808f718a0af4a1a3d1d90a884e76f207586a78f72181191e5b21e92f17  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
