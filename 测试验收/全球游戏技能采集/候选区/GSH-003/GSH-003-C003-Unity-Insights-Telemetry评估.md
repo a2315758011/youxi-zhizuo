@@ -30,7 +30,7 @@ reviewed_files:
   - 外部专业技能库/awesome-gamedev-agent-skills/skills/
   - 外部专业技能库/open-game-skills/
 duplicate_check:
-  related_existing_paths: [外部专业技能库/awesome-gamedev-agent-skills/skills/save-systems/, 外部专业技能库/open-game-skills/game-qa/, 外部专业游戏技能库/open-game-skills/balance-design/]
+  related_existing_paths: [外部专业技能库/awesome-gamedev-agent-skills/skills/save-systems/, 外部专业技能库/open-game-skills/game-qa/, 外部专业技能库/open-game-skills/balance-design/]
   overlap: PARTIAL
   unique_delta: 将游戏内容清单作为 telemetry registry 分母，使用稳定 typed IDs、上下文栈、事件 schema、遗留分析迁移清单和可复现 stream conformance 验收；是 Unity Insights Events 专用实现，不是通用 Analytics 教程。
 recommendation: PARTIAL_ADAPT
