@@ -32,6 +32,8 @@ reviewed_files:
   - skills/game-asset-vfx/references/procedural-shaders-and-flipbooks.md
   - skills/game-asset-vfx/references/profiling-and-acceptance.md
   - skills/game-asset-vfx/references/lifecycle-and-accessibility.md
+  - skills/game-asset-vfx/references/art-and-recipes.md
+  - skills/game-asset-vfx/references/glsl-studies-recipe-map.md
   - skills/game-asset-vfx/references/sources.md
   - skills/game-asset-vfx/references/web-rendering.md
   - skills/game-asset-vfx/references/unity.md
@@ -90,7 +92,7 @@ unverified:
 
 GitHub 仓库 metadata 未声明 license，树中未发现 LICENSE。无许可证不等于允许复制、改写或再分发，因此禁止将正文、references、脚本或测试复制进正式库。只能记录来源 URL、版本和非侵权性事实摘要，等待权利人明确许可。
 
-该技能链接到 Forgewright 的共享协议、animation-engineer、unity-shader-artist、unreal-technical-artist、根目录 scripts 和 schemas。只复制单个 SKILL.md 会造成依赖断链；即使未来获得许可，也必须先评估完整依赖闭包。
+该技能链接到 Forgewright 的共享协议、animation-engineer、unity-shader-artist、unreal-technical-artist、根目录 scripts 和 schemas。其 glsl-studies-recipe-map 还固定引用 gokayfem/glsl-studies commit f5bfb61914e9eb20db411891d9414ac0b6b24b83（MIT），但该上游 VFX collections 缺少逐文件署名/credit 记录，原文建议只作技术参考、优先重新推导，不直接复制代码。只复制单个 SKILL.md 会造成依赖断链；即使未来获得许可，也必须先评估完整依赖闭包和嵌套第三方声明。
 
 ## 6. 决策
 
