@@ -1,0 +1,10 @@
+# SHA-256 (UTF-8 file contents); this manifest excludes itself.
+9ffbe7509f5c176b2df36ef924bc6e289f301e8f767d5107b2321e093c561f12  测试验收/全球游戏技能采集/候选区/GSH-019/00-任务认领.md
+2b2c73b4307a2dc07a49af8d0110671b90489856ff6f1c9d73a04bd5911ac0f6  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C001-unity-6.7-lts-评估.md
+a71f20fcde660d605b791f8747ffacae651cf8058fce17834acbf68315224364  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C002-godot-4.8-stable-评估.md
+e06aa11e0fff0e337f2d7172b55414a50e58744240cfd9321bbf07868649441d  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C003-phaser-4.3.0-skills-评估.md
+3b9eac34bd7940040ef2a9da717bd075fb6612c48fe012cb9554921c83e9658a  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C004-unreal-5.9-mcp-eula-评估.md
+7278f5197133adeb0afd3fe2b57b595b367a11be98c5acab0ec15dc2cab8ce1e  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C005-unity-official-skills-upstream-评估.md
+58e66cfe3cabcda5a0f46c5b15150d5cd3740908ebf13584df6e4ba144dfccd6  测试验收/全球游戏技能采集/候选区/GSH-019/01-官方版本变更雷达.md
+c4f6eff041138c8803e14779d56e5a453eb6d0654a6063459a61b667b619b14e  测试验收/全球游戏技能采集/候选区/GSH-019/交付摘要.md
+e32426e52c57fbf9deddd7f1cdde498c58e120d0db9ee587b1a829a264b14951  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
