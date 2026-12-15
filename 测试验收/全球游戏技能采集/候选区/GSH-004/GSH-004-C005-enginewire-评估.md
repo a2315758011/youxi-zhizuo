@@ -44,7 +44,7 @@ MIT；原始 LICENSE 存在。未复制插件源码。
 
 ## 8. 示例、测试与证据
 
-仓库包含大量 C++ tests（例如 change journal、undo ledger、consent ledger、request queue、swarm）。当前 dev commit 对应 workflow run `49322569764` 为 cancelled；本轮没有本地编译或 Unreal runtime 测试。README 的 0.6.0 stable 与 dev package 0.6.1-beta-b 存在版本口径差异，必须固定 tag 后再试用。
+仓库包含大量 C++ tests（例如 change journal、undo ledger、consent ledger、request queue、swarm）。当前 dev commit 对应 workflow run `48958632547` 为 cancelled；本轮没有本地编译或 Unreal runtime 测试。README 的 0.6.0 stable 与 dev package 0.6.1-beta-b 存在版本口径差异，必须固定 tag 后再试用。
 
 ## 9. 建议与正式路径
 
