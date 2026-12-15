@@ -17,6 +17,10 @@
 - `upstream-snapshot/`：只保存建议局部适配的 MengTo/Skills 原始文件、MIT LICENSE 和本地隔离测试。
 - `SHA256SUMS.txt`：候选区文件 SHA-256 清单（不包含清单自身）。
 
+## 提交
+
+- PR：[#13](https://github.com/a2315758011/youxi-zhizuo/pull/13)，等待独立验收。
+
 ## 当前验证
 
 - SHA-256：14/14 PASS。
