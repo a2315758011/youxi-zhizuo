@@ -1,11 +1,11 @@
-f9ef75ed24e76e98f4507a86dbcc62b6424fb668f2a7492705cd5b6807985c7f  00-任务认领.md
-a8c7157dcffddecf3e08d5b504769e80be0f0564ce0f7314730b9757c205afbd  GSH-014-C001-microsoft-xag-gadpeg-评估.md
-161793b86ce8c1170006cc6c1133a02d27913b36901973b069a6b882b1cecfb2  GSH-014-C002-game-accessibility-guidelines-评估.md
-a72e885d9ad830e830e9ad92d47b0fcdfd13fe9e2ebb6572e6712c259ca92a19  GSH-014-C003-ablegamers-apx-评估.md
-879c5f3fe7472b73f59f30604c16fe8344c42d8ca7f2c55dadd85ccd77151415  GSH-014-C004-ubisoft-chroma-评估.md
-dfe3014f57d1dc0eed86fda7cf4998cf2d1828a61ef128ff4f050ae3592e3bde  GSH-014-C005-dichroma-评估.md
-0e1d374964536e36736b54996f6834ded201d34c14cc86dcb8fecefffff5c1f5  GSH-014-C006-access-pass-评估.md
-b11190d489f2ce6a1fe795fe69870577641e1f96321b421213b536cae755189e  game-accessibility-audit.skill-draft.md
-b0111d04f168deb1fa48b2196f39f542d770fb34ccc57ecc15afc827d89b0163  GSH-014-候选评估汇总.md
+e50ce28378bb2082138c4645dfd747e4434598fba6587832de6832246550a673  00-任务认领.md
+be3de65e8e54557ac3af525601d96c060fc6d078d5bf8b9c4e2276ca0d9b7d7c  GSH-014-C001-microsoft-xag-gadpeg-评估.md
+2805de8142f2972d086bcb194d8a782dd88361906d271ddcff795c7fcacd8797  GSH-014-C002-game-accessibility-guidelines-评估.md
+3d2fc280406e13a79418ffc52f1dda668275db00080ae7a8910e0dd0f6a5684b  GSH-014-C003-ablegamers-apx-评估.md
+a610670f1ec57324c09ad48eb2ac39d61ac7e82e4ff23a2d64c28cb92ab3f44b  GSH-014-C004-ubisoft-chroma-评估.md
+e84c091b3692213625b3cac37134a9776540d593d60c6d6a0827d4391f0afcc4  GSH-014-C005-dichroma-评估.md
+aef43b485dfa61e175d3d7dc4fe79f991b8c9d69040fea5d8c8de098947e0609  GSH-014-C006-access-pass-评估.md
+affd4d1aa009c8082f4f09aaae994a80743e97f290ace4ab102708e3ccd4add2  game-accessibility-audit.skill-draft.md
+8993171b035ca9aee10063168eddb76f08de01cf2072448bdaebcad5cae488c8  GSH-014-候选评估汇总.md
 
 # SHA-256 of all deliverable files except this manifest itself.
