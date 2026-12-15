@@ -48,3 +48,43 @@
 - quality_grade: C（内容可读，但无明确开放再分发许可，且具体更新时间/版本不明）
 - 建议路径：来源登记至 `程序开发/专业游戏技能库来源与中文调度索引.md` 的“已评估参考来源”区域；本候选阶段不修改正式索引。
 - 理由：适合作为通用范围清单和基础优先级参考；与 XAG/APX 和现有技能存在重叠，不应再复制一套平行 checklist。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C002
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: Game Accessibility Guidelines
+upstream:
+  repository: null
+  url: https://gameaccessibilityguidelines.com/full-list/
+  author: collaborative group of studios, specialists and academics
+  default_branch: website-current
+  commit_or_version: no visible version number
+  checked_at: 2026-12-15
+license:
+  type: UNKNOWN
+  file: no explicit open license found on reviewed pages
+  redistribution: UNKNOWN
+target:
+  engines: [engine-neutral]
+  versions: [unversioned website]
+  platforms: [cross-platform game design]
+  agent_tools: [web checklist; Excel download not reviewed]
+dependencies: [web access; spreadsheet software optional]
+reviewed_files: [Full list, Why and how]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md, input-systems/SKILL.md, game-localization/SKILL.md]
+  overlap: PARTIAL
+  unique_delta: reach-impact-value prioritization and Basic/Intermediate/Advanced cross-disciplinary checklist
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [Full list and workflow page read; Excel not downloaded]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#已评估参考来源
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [license, last update date, Excel content and license]
+decision_reason: Reference is useful, but overlaps existing sources and lacks a verified redistribution license.
+```
