@@ -82,6 +82,10 @@
 
 - [塔防、敌人 AI 与战斗反馈技能](./外部专业技能库/open-game-skills/README.zh.md)：新增 tower-wave、spawn-wave、enemy-ai、enemy-perception、target-priority、collision-layers、hitbox-hurtbox、projectile-hitscan、ability-gate、juice-vfx，重点补齐塔防波次、敌人感知、确定性目标选择、碰撞过滤和特效表现边界。
 
+
+## 全球游戏技能库升级治理
+- [全球游戏技能库升级目标与协作治理](./程序开发/全球游戏技能库升级目标与协作治理.md)：统一全球优质技能库的扩展目标、多 AI 并行任务分配、候选去重、质量准入、主库保护和阶段验收。
+
 ## 每日游戏技能搜集
 - [Phaser 4 官方 AI 技能](./外部专业技能库/Phaser4官方技能/README.md)：归档 27 项 Phaser 4.2.1 官方子系统技能，覆盖动画、粒子、Tween、相机、资源、物理、场景和响应式布局；MIT。严格与 Phaser 3.90 隔离，当前 PVZ 工程不可直接使用，评级 B。
 - [Phaser 3.90 运行时资产集成](./外部专业技能库/Phaser3.90运行时资产集成/README.md)：自编写版本专用技能，覆盖分层角色、动画状态、事件、粒子、锚点、碰撞代理和真实运行验收；B 级待工程 A/B 实测。
