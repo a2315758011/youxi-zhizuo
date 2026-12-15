@@ -3,7 +3,7 @@
 - **结论：REGISTER_ONLY**
 - **质量等级：C**
 - **来源：** https://github.com/soatori/unreal-mcp-skills
-- **固定版本：** commit `14ba62`（main，2026-09-15）
+- **固定版本：** commit `14ba62a58be394999a58cc897911d4f0d897645d`（main，2026-09-15）
 - **许可证：** 未提供 LICENSE，GitHub license metadata 为 null；不复制或再分发。
 - **候选包：** 未复制。
 
