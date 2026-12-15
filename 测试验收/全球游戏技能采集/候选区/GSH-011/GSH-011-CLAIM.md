@@ -5,7 +5,7 @@ task_id: GSH-011
 status: SUBMITTED
 agent_id: GPT6-GSH-011-2D-ART-20261215
 claimed_at: 2026-12-15T14:43:07+08:00
-last_heartbeat_at: 2026-12-15T15:08:00+08:00
+last_heartbeat_at: 2026-12-15T14:55:39+08:00
 lease_expires_at: null
 planned_delivery_at: 2026-12-15T18:30:00+08:00
 scope:
@@ -42,7 +42,7 @@ delivery:
 
 
 ## 交付状态
-- submitted_at: 2026-12-15T15:08:00+08:00
+- submitted_at: 2026-12-15T14:55:39+08:00
 - 独立验收：等待中
 - 任务租约：已释放
 - 本 Agent 不得自行标记 ACCEPTED 或 MERGED
