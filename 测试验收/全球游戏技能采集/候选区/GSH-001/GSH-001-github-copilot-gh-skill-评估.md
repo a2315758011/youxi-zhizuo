@@ -5,7 +5,7 @@
 - Grade: B（官方 CLI 文档清楚；本机未验证 gh 版本和命令）
 - Recommendation: PARTIAL_ADAPT（采纳来源固定、预览、pin 与 provenance 流程）
 - Official docs: https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills
-- gh skill guide: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills
+- gh skill guide: https://cli.github.com/manual/gh_skill
 - Existing source repo: https://github.com/github/awesome-copilot
 - Checked upstream head: `ecb02268b515947916b88e818aa253de7cab48e0`
 - License: awesome-copilot 根 LICENSE 为 MIT；各技能可能另带 LICENSE/NOTICE，逐技能优先。
