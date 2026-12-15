@@ -6,14 +6,14 @@ task_id: GSH-019
 agent_id: GPT6-GSH-019-OFFICIAL-RADAR-20261215
 name: Unity 6.7 LTS（6000.7）官方版本变更
 upstream:
-  repository: Unity-Technologies/Unity-Documentation
+  repository: Unity official documentation and release pages (no public source repository for this release-note page)
   url: https://unity.com/blog/unity-6.7-lts-is-now-available
   author: Unity Technologies
-  default_branch: official documentation
+  default_branch: official documentation pages
   commit_or_version: Unity 6.7 LTS / 6000.7；官方发布 2026-12-09
   checked_at: 2026-12-15
 license:
-  type: Unity proprietary documentation / Unity Companion License applies to Unity Skills, not this release-note summary
+  type: Unity proprietary documentation; this report contains links and factual summaries only
   file: https://unity.com/legal
   redistribution: NOT_ALLOWED
 target:
