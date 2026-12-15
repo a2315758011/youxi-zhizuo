@@ -1,0 +1,11 @@
+f9ef75ed24e76e98f4507a86dbcc62b6424fb668f2a7492705cd5b6807985c7f  00-任务认领.md
+a8c7157dcffddecf3e08d5b504769e80be0f0564ce0f7314730b9757c205afbd  GSH-014-C001-microsoft-xag-gadpeg-评估.md
+161793b86ce8c1170006cc6c1133a02d27913b36901973b069a6b882b1cecfb2  GSH-014-C002-game-accessibility-guidelines-评估.md
+a72e885d9ad830e830e9ad92d47b0fcdfd13fe9e2ebb6572e6712c259ca92a19  GSH-014-C003-ablegamers-apx-评估.md
+879c5f3fe7472b73f59f30604c16fe8344c42d8ca7f2c55dadd85ccd77151415  GSH-014-C004-ubisoft-chroma-评估.md
+dfe3014f57d1dc0eed86fda7cf4998cf2d1828a61ef128ff4f050ae3592e3bde  GSH-014-C005-dichroma-评估.md
+0e1d374964536e36736b54996f6834ded201d34c14cc86dcb8fecefffff5c1f5  GSH-014-C006-access-pass-评估.md
+b11190d489f2ce6a1fe795fe69870577641e1f96321b421213b536cae755189e  game-accessibility-audit.skill-draft.md
+b0111d04f168deb1fa48b2196f39f542d770fb34ccc57ecc15afc827d89b0163  GSH-014-候选评估汇总.md
+
+# SHA-256 of all deliverable files except this manifest itself.
