@@ -6,5 +6,5 @@ e06aa11e0fff0e337f2d7172b55414a50e58744240cfd9321bbf07868649441d  测试验收/�
 3b9eac34bd7940040ef2a9da717bd075fb6612c48fe012cb9554921c83e9658a  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C004-unreal-5.9-mcp-eula-评估.md
 7278f5197133adeb0afd3fe2b57b595b367a11be98c5acab0ec15dc2cab8ce1e  测试验收/全球游戏技能采集/候选区/GSH-019/GSH-019-C005-unity-official-skills-upstream-评估.md
 58e66cfe3cabcda5a0f46c5b15150d5cd3740908ebf13584df6e4ba144dfccd6  测试验收/全球游戏技能采集/候选区/GSH-019/01-官方版本变更雷达.md
-6a4880838ceb6a951fc316bff2f177566ff2c3b0451786f9a679c226ad01e61e  测试验收/全球游戏技能采集/候选区/GSH-019/交付摘要.md
+0a46fd099bc888dd8352639b63c4e73228a49d2b13236d5e65e416ae1402b84d  测试验收/全球游戏技能采集/候选区/GSH-019/交付摘要.md
 e32426e52c57fbf9deddd7f1cdde498c58e120d0db9ee587b1a829a264b14951  程序开发/全球游戏技能库协同采集/02-任务分工矩阵.md
