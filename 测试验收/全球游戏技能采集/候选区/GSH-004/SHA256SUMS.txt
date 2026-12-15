@@ -12,7 +12,7 @@ f081aa3e9f2584d2b245be89b38a0c8679f75f7509e686a965eac2a563777c91  测试验收/�
 42869ce5144152d7be190e60b79064dd5a4b6002db1ca11776aed80386a90436  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C006-ueblueprintmcp-评估.md
 adbfb3c30d10429e916792ec062d21b2cfc4d8f8023b74f437a05305ca1ce0fa  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C007-soatori-unreal-mcp-skills-评估.md
 fb0da998f9f895e5c23d16c597534c254c2b25fd669cabcda948749c6d0eabf0  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-C008-edemaistre-unreal-expert-skills-评估.md
-6bc97fd67d36f10e1516d5368a7e7903463d8090c01fff02871a67d583713a57  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-成果交接报告.md
+9b5ab4adf22039bec33be0cb04006769e3b3d703f6310e9d6c0ba3f7ac3d0c10  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-成果交接报告.md
 761435b19b4ea8de12c060d6c8361f1df9e8c89608cf2ef60876c01f85cabac6  测试验收/全球游戏技能采集/候选区/GSH-004/GSH-004-生态与版本矩阵.md
 216fdf58bf80c0dcd440f1eec5238c8cbd699b7f5cc16bb3b16068d905ab7466  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/.claude-plugin/plugin.json
 5b337be051359edcdec510103aee15f5f870efb38b6d42eecd685dc3582314a6  测试验收/全球游戏技能采集/候选区/GSH-004/candidates/epic-unreal-skills/LICENSE
