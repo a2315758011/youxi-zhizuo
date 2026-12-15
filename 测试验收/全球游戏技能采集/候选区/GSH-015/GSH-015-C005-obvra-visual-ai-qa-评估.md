@@ -50,3 +50,43 @@ Obvra 提供视觉驱动的游戏 QA Agent：通过录制真实试玩、视觉�
 - quality_grade: C
 - 建议路径：`程序开发/专业游戏技能库来源与中文调度索引.md` 的 Visual AI QA / Commercial tools 区域。
 - 理由：黑盒视觉 Agent 对没有 Probe 的游戏有价值，但自动化能力需要付费，免费层会上传录制内容，且没有可审阅代码或独立测试；不适合直接引入默认工作流。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-015-C005
+task_id: GSH-015
+agent_id: GPT6-GSH015-GAME-QA-20261215
+name: Obvra Visual AI QA
+upstream:
+  repository: null
+  url: https://obvra.com/
+  author: Obvra
+  default_branch: commercial product
+  commit_or_version: current product pages checked 2026-12-15
+  checked_at: 2026-12-15
+license:
+  type: proprietary commercial service
+  file: no public source license
+  redistribution: NOT_ALLOWED
+target:
+  engines: [vendor claims Unity, Unreal, Godot, Roblox, HTML5 and custom engines]
+  versions: [not specified on reviewed pages]
+  platforms: [desktop/browser/cloud]
+  agent_tools: [Obvra visual AI QA service]
+dependencies: [account, AI credits; paid automation plan]
+reviewed_files: [official home, pricing, record playtests, AI interpretation, test builder, visual targets, automated test runs, visual validation, regression pages]
+duplicate_check:
+  related_existing_paths: [gameplay-harness, gameplay-validation, gamedev-game-testing]
+  overlap: PARTIAL
+  unique_delta: visual-only black-box AI playtesting and visual regression without game SDK
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [Vendor pages and public pricing reviewed; no source or independent CI]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#Visual-AI-QA
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [Cocos/Phaser support, local data boundaries, AI credits consumption, visual regression accuracy]
+decision_reason: Paid proprietary tool; free Capture uploads recordings to a web workspace; no user build or source validation.
+```
