@@ -1,0 +1,5 @@
+9064f9e696029d3e21371dcb8938096d1c7b35b299457d65f655ad32314d8a77  00-任务认领.md
+9eb9bddf0093e3936ba1d5fb3a1110497f0862641058e78eddea7194c51d0b5f  GSH-019-官方版本变化清单.md
+243bd3f0b0360fddb81e5039e2c61b8aeb0fd87be6638e13bb26454c44f9bafe  GSH-019-技能更新待办.md
+
+# SHA-256 of all deliverable files except this manifest itself.
