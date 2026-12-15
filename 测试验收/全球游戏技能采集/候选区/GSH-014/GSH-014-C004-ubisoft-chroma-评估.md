@@ -88,7 +88,7 @@ target:
 dependencies: [Visual Studio C++ toolchain for build, Windows Graphics Capture, Direct3D 11, DXGI, WinRT, GDI+, bundled binary dependencies]
 reviewed_files: [README.md, LICENSE, THIRDPARTYNOTICES.txt, source/UbiChroma.vcxproj, source/UbiChroma.sln, source/source/UbiChroma.cpp, source/source/SimpleCapture.cpp, source/source/App.cpp, source/headers/Helper.h, source/headers/SimpleCapture.h]
 duplicate_check:
-  related_existing_paths: [game-ui-ux/SKILL.md, game-qa/SKILL.md]
+  related_existing_paths: [game-ui-ux/SKILL.md]
   overlap: PARTIAL
   unique_delta: real-time color-vision simulation on a running game window without engine integration
 recommendation: REGISTER_ONLY
