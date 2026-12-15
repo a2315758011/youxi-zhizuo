@@ -1,0 +1,36 @@
+# SHA-256 manifest — GSH-004
+
+算法：SHA-256
+生成时间：2026-12-15T14:30:09+08:00
+范围：本目录内除本清单自身以外的全部交付文件。C001 上游源文件均来自固定 commit f3742d7b688690810df369802b90430324e380b9；8 个 Skill 入口以 .source 后缀隔离正式技能计数。
+
+772171184ef5361bbe682088c7a8472f82a5babd0cbb0423410e253c7de22dc7  GSH-004-C001-quodsoler-unreal-engine-skills-评估.md
+83e8dca9c16b44ee9e4e10fd696f37587f7c85c8050bfc961325d0d23dee0431  GSH-004-C002-unreal-expert-skills-评估.md
+8ee26c5e02b1750eeaa3d6cb89fa725cb6c5a3a785561d551824745dbc8353ca  GSH-004-C003-官方Unreal-MCP-评估.md
+c8c4754c115a6854c5e99a5dfe049747d4897fd9e6e3970cd761a017fd4f5eb0  GSH-004-C004-Epic官方自动化文档-评估.md
+52bf2032eef605702fa106b8760a747778aab753d1aa96182d61a5309b28dd09  GSH-004-CLAIM.md
+ce4f120a3fea8372d641928fb93c5dd66db21a7e7942cf8ef4e0b569e832a39b  GSH-004-总结与交接.md
+6ca7a178e0975fe5a8460542444252260a92993430286ecc437dc843b83e2a7d  UPSTREAM-CONTENTS.md
+5ab97d29a2c68d17b1a9400283b85836b5e3759dd893f377b6622dc732a3f357  upstream/quodsoler-unreal-engine-skills/LICENSE
+6c42a871317fd5225519e03d7fd72021dba84b59f660388d7d3fd72ae183d1b6  upstream/quodsoler-unreal-engine-skills/skills/ue-editor-tools/references/detail-customization-patterns.md
+d2ba24e9cda66e1e3d3ce259b0157fc12bb0c714dc353f5bd6572886a8f9ebbf  upstream/quodsoler-unreal-engine-skills/skills/ue-editor-tools/references/editor-module-setup.md
+6e8b27bfc7081af3de8481e8a77877e27a39c411db8ac80fcfd712d6a7189d11  upstream/quodsoler-unreal-engine-skills/skills/ue-editor-tools/SKILL.md.source
+c744ec6daa3d35b6c89db2671a6ec9ebba713d3517f6d472f92e7db0a36896e0  upstream/quodsoler-unreal-engine-skills/skills/ue-gameplay-abilities/references/ability-task-reference.md
+f91a2dfb901e43eadaf3258f6687a726cf23ccefdb847e74c83b2dc2f964b158  upstream/quodsoler-unreal-engine-skills/skills/ue-gameplay-abilities/references/gameplay-effect-reference.md
+f1effda479fb0fc965ed0a238c2648a5891ef927e553fa4626402c24e747839a  upstream/quodsoler-unreal-engine-skills/skills/ue-gameplay-abilities/references/gas-setup-patterns.md
+212a0ab0730570ef86fb115efba0925afd26ed4a8b652204a1c519dbf07dab0e  upstream/quodsoler-unreal-engine-skills/skills/ue-gameplay-abilities/SKILL.md.source
+c39bf5e072665d4364351d98325adf4592a0108dd2e7a159b5736d911bf3b33e  upstream/quodsoler-unreal-engine-skills/skills/ue-mass-entity/references/mass-entity-patterns.md
+c859ef21b5c0b979b8fa7db3505df135b82fa610dc5f2636c538fc5f338723fa  upstream/quodsoler-unreal-engine-skills/skills/ue-mass-entity/references/mass-fragment-reference.md
+c89c4f26840a349034a15b19e7089edb6b3cd32f4009dd0d5971502c074bc20f  upstream/quodsoler-unreal-engine-skills/skills/ue-mass-entity/SKILL.md.source
+0b0d543c657663439edc81ed4b85bf00e1ec4ea5f598ecc14021d4fd08f7526e  upstream/quodsoler-unreal-engine-skills/skills/ue-networking-replication/references/replication-patterns.md
+3310873d471ce039ca21e822d829778555e516014e194acbc03841cb5bb62948  upstream/quodsoler-unreal-engine-skills/skills/ue-networking-replication/references/rpc-decision-guide.md
+fb9bb8192da0da19a56507a2a91fa97378a5350266145083374c9bca27e6cd55  upstream/quodsoler-unreal-engine-skills/skills/ue-networking-replication/SKILL.md.source
+69766ff96f466fdeb86ce1708361afdb2de8ffd8113c83b672be599e875f6b7c  upstream/quodsoler-unreal-engine-skills/skills/ue-project-context/SKILL.md.source
+671876fa579ce878252e7a91afcf2c64cb25808180da3bc9e45381692b52bdda  upstream/quodsoler-unreal-engine-skills/skills/ue-serialization-savegames/references/save-system-architecture.md
+2b17e7e40d6038c379c08f25247cd8cc18b04c87f36ddf240fca8bd7eb337718  upstream/quodsoler-unreal-engine-skills/skills/ue-serialization-savegames/SKILL.md.source
+9e0df84985ffa1cbeb7a20fdd7de541fa2f14ce5acaa4ba823c1425c5beeac85  upstream/quodsoler-unreal-engine-skills/skills/ue-state-trees/references/state-tree-mass-integration.md
+3f32927617120364620d0233ade0f92031381a39fe665f36d28d09a1670b46b6  upstream/quodsoler-unreal-engine-skills/skills/ue-state-trees/references/state-tree-patterns.md
+715a9fac48da6610ca91f5dc0ef0e2462d0c23ea1f24ac8c454049e0e2f0148f  upstream/quodsoler-unreal-engine-skills/skills/ue-state-trees/SKILL.md.source
+9dc8d33090d60db1350ac7f756b948500a602126d46979ba56827994818dc7de  upstream/quodsoler-unreal-engine-skills/skills/ue-testing-debugging/references/automation-test-patterns.md
+ebd53693a9fabb0012f22ec62a220f0ff7a7d83af5b52504160875cf9d64d506  upstream/quodsoler-unreal-engine-skills/skills/ue-testing-debugging/references/profiling-commands.md
+a486848b5f88095f4b1e649ad1ffb73f17ab80b51f9a3afa4886629c0e7cfdd6  upstream/quodsoler-unreal-engine-skills/skills/ue-testing-debugging/SKILL.md.source
