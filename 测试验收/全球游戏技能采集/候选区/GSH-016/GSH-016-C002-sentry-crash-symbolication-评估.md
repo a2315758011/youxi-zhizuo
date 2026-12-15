@@ -105,3 +105,48 @@ sha256_manifest: [../SHA256SUMS.txt]
 unverified: [Cocos native adapter, Phaser production source maps, data retention/hosting terms, synthetic crash and symbolication]
 decision_reason: Current skills classify crashes but lack the full release symbolication chain; write an original workflow and keep Sentry optional.
 ```
+
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-016-C002
+task_id: GSH-016
+agent_id: GPT6-GSH016-GAME-PERF-RELEASE-20261215
+name: Sentry Native + JavaScript SDK family
+upstream:
+  repositories:
+    - getsentry/sentry-native
+    - getsentry/sentry-javascript
+  urls:
+    - https://github.com/getsentry/sentry-native
+    - https://github.com/getsentry/sentry-javascript
+  author: Sentry contributors
+  default_branch: master
+  commit_or_version: Native 0.17.8 tag 3a75314cf1549faf24ba34e63162687469d57b69; JS 11.27.0 tag 3498d8e505b9b8c78436c176f9085c06a6de9d2c
+  checked_at: 2026-12-15
+license:
+  type: MIT SDK; Sentry CLI FSL-1.1-Apache-2.0; server/service separate
+  file: sentry-native/LICENSE; sentry-javascript/LICENSE
+  redistribution: CONDITIONAL
+target:
+  engines: [C/C++ native, browser JavaScript; official wrappers Unity, Unreal, Godot]
+  versions: [sentry-native 0.17.8; sentry-javascript 11.27.0]
+  platforms: [Windows, macOS, Linux; browser]
+  agent_tools: [CMake SDK, Vite/webpack/Rollup/esbuild plugins, Sentry CLI]
+dependencies: [Sentry DSN/project or approved self-hosted endpoint, debug artifacts/source maps, native crash handler]
+reviewed_files: [Native README/LICENSE/CMake/header/crashpad backend/Windows minidump/example/CI; JS LICENSE/Browser SDK/Core Client/CI; official source map and Native docs]
+duplicate_check:
+  related_existing_paths: [game-qa, gameplay-validation, ship-checklist]
+  overlap: PARTIAL
+  unique_delta: release-linked crash grouping, native debug symbol and JS source-map symbolication, release health
+recommendation: PARTIAL_ADAPT
+quality_grade: B
+verification:
+  commands: []
+  actual_output: [Native release tag License/E2E/Console/CI passed; JS release tag License and Build/Test passed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/游戏崩溃符号化与发布健康/SKILL.md
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [Cocos native adapter, Phaser production source maps, data retention/hosting terms, synthetic crash and symbolication]
+decision_reason: Current skills classify crashes but lack the full release symbolication chain; write an original workflow and keep Sentry optional.
+```
