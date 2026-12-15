@@ -1,0 +1,49 @@
+# SHA-256 manifest — GSH-018
+
+算法：SHA-256
+生成时间：2026-12-15T15:04:04+08:00
+范围：本目录内除本清单自身以外的全部文件。Game Dev Studio 的 37 个源文件固定在 commit df8c5490149456b5ed329c7f73b61ca5ac9110aa；Skill 入口以 .source 后缀保存。
+
+cf898805ca2030d752e7218f36444c0bb03e852b5e2bc2ce59b3d21861e5565b  GSH-018-C001-Game-Dev-Studio-协作协议评估.md
+7109244c2f50db6f8108469a970b8c1a78925c261163b504c9e992ad772cb1cc  GSH-018-C002-Codex-Game-Feature-Workflow-评估.md
+cc36c66bda1a1cd8758ea7309d478fda1458daa008f7a821e2246c45c758a2c6  GSH-018-C003-Agent-Studio-评估.md
+4a971c3ea52ecc4577a5c6e3703d0c06626b30b2720cb56605c2820a6100ad82  GSH-018-CLAIM.md
+49b128889e605f90c45ce94e08cc2d6e90c1482fe27c27151777e2280e34f568  GSH-018-总结与交接.md
+114aa7825c65d7f9bf3196e2f288e23ca9667122ad07fc4e063179a23b6ee8bb  UPSTREAM-CONTENTS.md
+305297a068615e794b760cd287e8310f7809677ee4daac0bfb27b6e9e451c107  upstream/game-dev-studio/AGENTS.md
+7d61a821e0a9d0d9b820acf739188c08261607d65c0698f10f0875a81e137897  upstream/game-dev-studio/agents/architecture/technical-director.md
+75f016f3a7781e43d2eca02b1c0c1451588b4a4f76cad9bb63dd19d55e6f3c90  upstream/game-dev-studio/agents/concept/art-director.md
+e12821e227d4b00038a6a96d3caeb0e6633d214d066736219be33827eac893c3  upstream/game-dev-studio/agents/concept/creative-director.md
+3acf166b778d81184b539f9b4f72ede507fd775f6e1d449d8ecbe834bc036354  upstream/game-dev-studio/agents/design/game-designer.md
+4057fb1ec6e2839f1ec3d92a29404438e6151734ba19b7adc37b6e846ce606e9  upstream/game-dev-studio/agents/design/narrative-director.md
+a834842e00716fdc0e71b9b806e1605c9b43e00c4c984cd7136da8d0df44794e  upstream/game-dev-studio/agents/pre-production/producer.md
+f00d9103c97f5800e4254f7a3178cb89b9a9f17ecc2a74e7024f83939fa1ef90  upstream/game-dev-studio/agents/production/lead-programmer.md
+cbaf675fca031ad1644606d21b94107933c0db39629df0195b650ce407658c5a  upstream/game-dev-studio/agents/production/sound-designer.md
+c9b96ba12988b4d50c8269e6ebc13b7b104098250dc59bf57ac705ec9bd97167  upstream/game-dev-studio/agents/production/ui-programmer.md
+22e027633762e433a7824508572c7df978018aa6895e137ceda4eef1b5a55cb3  upstream/game-dev-studio/agents/qa/qa-lead.md
+2adf5d1291251476ce19b248d06d84fe89647cc345149da80ee7f4c87a26feca  upstream/game-dev-studio/docs/collaboration.md
+3366e6bbadf3931bf7bb2ac887e630cb7b9334c58531fb8ceefe46fe2e076029  upstream/game-dev-studio/docs/multi-platform.md
+537346b15448da5847b9c29881329e95bc3a1febf91267bc72ffb69fb7222c90  upstream/game-dev-studio/docs/workflow.md
+8575b9bb6335408f259f560867bcaf5c47c0d1a1db037b95ffec1b576b38e606  upstream/game-dev-studio/LICENSE
+bd1a2bfd439bee2b20221a7607ddcc903cb1a8ee5b87b3d4b06bf57a1dc175da  upstream/game-dev-studio/skills/architecture/SKILL.md.source
+181c82233355f7ad941d90832bb4ddca661e4121b542275885eacf1f3566fcd5  upstream/game-dev-studio/skills/art-bible/SKILL.md.source
+cc9519bb91ad734e73e023675a1679253cba6a78fff5caa10cfd0da51a0a2690  upstream/game-dev-studio/skills/brainstorm/SKILL.md.source
+a7b524103da56fabeaf308299e06c28818623f48f1be51e928e5dd25fbc6e056  upstream/game-dev-studio/skills/game-design-doc/SKILL.md.source
+89b95120f8b825d46f9f1db86830cbcb2db89cbc0cfbe28785cff627d315d2d7  upstream/game-dev-studio/skills/prototype/SKILL.md.source
+55ca3ef8c41ab982adabe960c8fe2d02200c51be6d433f65fd9dbac0201d4aa7  upstream/game-dev-studio/skills/qa-test/SKILL.md.source
+44d7ebc4bc158121f4c20ad0597735ad39963fa55cfc4b6662fd54b99d0c4e9a  upstream/game-dev-studio/skills/release/SKILL.md.source
+b97d7e16048c58bef3f521e5a86b79a56b38d845de81531e4496053578e1ad4d  upstream/game-dev-studio/skills/setup-engine/SKILL.md.source
+80104aa687fbc21a9af807afe8af8b6f1c69bbf34d313be31bd59c6c28877b8a  upstream/game-dev-studio/skills/sprint-dev/SKILL.md.source
+fa88df079af6d84564fa3fabf784e8f55976c692df7b2506f14738f01c9f7c2d  upstream/game-dev-studio/skills/start/SKILL.md.source
+5be6af0105da9afcbb3c2ef2fef4cebeca33e11d6bbb0aa3aa4d9e47de2a27d3  upstream/game-dev-studio/studio-config/claude-code/README.md
+61dd0ced31244d67f4f9212ff1eb88d6bce9f8dff2239ab53df2f38b685d84e6  upstream/game-dev-studio/studio-config/codex/README.md
+4198c6b9ec441aa6b3a3d63d0c7877c71d653a00332ac11e03ab77de4d82e60e  upstream/game-dev-studio/studio-config/cursor/README.md
+860bb7bdae184d462e4512686ae444b9c3cf14cd134ba0d5cea649b67dd6edfb  upstream/game-dev-studio/studio-config/gemini/README.md
+fb8eddd29654e03e203a48562c8da93075cbc2697a1f054e89626018a52e1782  upstream/game-dev-studio/studio-config/openclaw/README.md
+971217b264b13d82aa59e6df142f5fc31a8be8b29ee31a55ccf1ce5adc33b962  upstream/game-dev-studio/templates/adr/architecture-decision-record.md
+55c3b202f16cc596d2361e1c13fc41d91664cfcd32f3c094b0224a4180d1e3a7  upstream/game-dev-studio/templates/adr/architecture-traceability.md
+0b903718e2b335cda1ab7c2d40666f13b5a06771935a0fe80f2793e5b8c58f33  upstream/game-dev-studio/templates/gdd/game-concept.md
+630f144c2d4b968c87270f9613fb5d927737009cd3a0d35c50eb26f6d26db245  upstream/game-dev-studio/templates/gdd/game-design-document.md
+3231be8d0740c78932773496aa9f31879ae3aa2baa46361312cd2044da0868c8  upstream/game-dev-studio/templates/gdd/level-design-document.md
+2f3b5c3f9135b88829da1a0f3adbd06f603049465e1ad84eddd86a99ba0d8265  upstream/game-dev-studio/templates/ux/hud-design.md
+35f0239fdc49fd917ff38701ae4a7839953645b6d590ededea8a0a4c27ce5104  upstream/game-dev-studio/templates/ux/ux-spec.md
