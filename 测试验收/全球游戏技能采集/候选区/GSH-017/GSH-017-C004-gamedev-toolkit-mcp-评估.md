@@ -53,6 +53,10 @@ reviewed_files:
   - .claude/skills/blockbench-modeling/SKILL.md
   - COPYRIGHT
   - servers/aseprite/LICENSE
+  - servers/godot/LICENSE
+  - servers/blockbench/LICENSE
+  - servers/audacity/LICENSE
+  - servers/obsidian/LICENSE
   - scripts/verify_toolkit.py
 duplicate_check:
   related_existing_paths:
@@ -95,9 +99,18 @@ decision_reason: "它有完整的 toolkit.json 单一注册表、跨平台安装
 - Agent 路由 Skill 规定 Aseprite、Blockbench、Audacity、Godot 的职责和文件交接边界。
 - 有 Windows setup.ps1 和 macOS/Linux setup.sh。
 
-## 不直接导入的原因
+## 组件许可证核对与不直接导入的原因
 
-1. 整体 GPL-3.0-or-later；其中 Blockbench MCP plugin 为 GPL-3.0，rfxgen 与 FFmpeg MCP 也是 GPL 系列；其他子项目保留 MIT/Apache 等原许可证。不能把整个组合拆出来当作 MIT 或无许可证 Skill。目标仓库许可证兼容性未确认，因此不复制。
+- 根 LICENSE 文件文本为 GPL-3.0；COPYRIGHT 与 README 声明 GPL-3.0-or-later，存在 SPDX 表述差异，需维护者确认。
+- Blockbench 插件 LICENSE：GPL-3.0。
+- Audacity MCP LICENSE：Apache-2.0。
+- Obsidian MCP LICENSE：MIT。
+- Godot MCP LICENSE：MIT（原作者与 fork/扩展版权均保留）。
+- Aseprite MCP LICENSE：MIT（原作者与 fork/扩展版权均保留）。
+- rfxgen、FFmpeg 是该仓库 first-party 代码，未发现各自独立 LICENSE；按根许可证 GPL 系列处理。
+- CREDITS/COPYRIGHT 另列上游来源与归属；外部工具本体的许可证（如 FFmpeg binary、Aseprite、Godot）不自动随 MCP 源码许可证授予。
+
+1. 整体 GPL-3.0 系列；其中 Blockbench MCP plugin 为 GPL-3.0，rfxgen 与 FFmpeg MCP 也是 GPL 系列；其他子项目保留 MIT/Apache 等原许可证。不能把整个组合拆出来当作 MIT 或无许可证 Skill。目标仓库许可证兼容性未确认，因此不复制。
 2. GitHub API 的 license 元数据标 GPL-3.0，而 toolkit.json/COPYRIGHT 标 GPL-3.0-or-later；虽然两者都指向 GPLv3 系列，但 SPDX 表述需维护者确认。
 3. 仓库覆盖多个引擎和美术领域，和当前技能库的 Cocos、Unity MCP、AI Game Art Pipeline、DSH 插件开发等存在高语义重叠。
 4. 上游主提交日期为 2026-07-30，最后推送 2026-10-01；存在 Ubuntu/Windows CI 和多子项目测试，但最近提交距检索日已有一段时间。
@@ -105,4 +118,4 @@ decision_reason: "它有完整的 toolkit.json 单一注册表、跨平台安装
 
 ## 阅读与验证边界
 
-已实际阅读 README、toolkit.json、CREDITS、安装指南、AGENTS.md、game-asset-pipeline / aseprite-godot-pipeline / blockbench-modeling 三个 Skill、COPYRIGHT、Aseprite 子目录 LICENSE、CI workflow、verify_toolkit.py 和 test_vendored.py。上游 Actions 对该 commit 显示成功；没有运行任何 setup/verify 脚本，没有复制上游内容。B 级登记候选。
+已实际阅读 README、toolkit.json、CREDITS、安装指南、AGENTS.md、game-asset-pipeline / aseprite-godot-pipeline / blockbench-modeling 三个 Skill、COPYRIGHT、根 LICENSE、Aseprite/Godot/Blockbench/Audacity/Obsidian 各自 LICENSE、CI workflow、verify_toolkit.py 和 test_vendored.py。rfxgen/FFmpeg 未发现独立 LICENSE，按根许可证处理。上游 Actions 对该 commit 显示成功；没有运行任何 setup/verify 脚本，没有复制上游内容。B 级登记候选。
