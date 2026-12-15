@@ -1,10 +1,10 @@
-609289ef6ad49691525ebed23aac355235a27ed97a76ce6ae96f35a756a2a3be  00-任务认领.md
+502095ecbe17c90ca6111f6b1b5165de31048d12ac6491f540df31df71584a0c  00-任务认领.md
 ad2ef83480cdd297971b85d60e808d2cc254faf5a265ce0879c3e6c8f58ca34b  GSH-015-C001-playtester-评估.md
 cb57dcd9744ba15639e02a4f94e09976ffcce9854c9266574a2e63703141b916  GSH-015-C002-aura-autopilot-评估.md
 a6dd60a21bfa98296e3b74fbff873f54ccdaf8d361d877693a5f4c3b53be2699  GSH-015-C003-qaping-human-playtest-replay-评估.md
 9eb0aa2add66c93c5ad9e34b6fa04da65d5de61246bf462c746db05077d50ffd  GSH-015-C004-gamedriver-mcp-test-assistant-评估.md
 c37e1ab161fb9ab811fd732a2bad37d1b49a405949129074956cea55ed56ccc3  GSH-015-C005-obvra-visual-ai-qa-评估.md
 5b2ce23f3eb8766c7c864f19615369c04845db9d1f914394703750b32a001dac  agentic-game-playtest-orchestration.skill-draft.md
-7f519e5289de90e6987df60dc9df4132f98dcdbaaa309d8c93a326387049acbe  GSH-015-候选评估汇总.md
+95cc356bb99bfed0e76b3735c2e433fbbd4c5835a4513ec9e3f97e099b5c98e8  GSH-015-候选评估汇总.md
 
 # SHA-256 of all deliverable files except this manifest itself.
