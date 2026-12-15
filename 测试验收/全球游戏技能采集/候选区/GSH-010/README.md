@@ -11,6 +11,10 @@
 - C005 MengTo Author Game Levels：REGISTER_ONLY。Three.js 单平面关卡专用。
 - C006 NVlabs Game Narrative Director：REJECT。角色化、模型/工具绑定、缺少独立 reference。
 
+## 提交
+
+- PR：[#15](https://github.com/a2315758011/youxi-zhizuo/pull/15)，等待独立验收。
+
 ## 目录
 
 - `GSH-010-任务认领记录.md`：任务认领和状态。
@@ -18,7 +22,7 @@
 - `GSH-010-C00*-*-评估.md`：每个候选一份独立记录。
 - `upstream-snapshot/fcsouza-agent-skills/`：三项叙事技能、原始 MIT LICENSE、全部来源 references 和模板。
 - `upstream-snapshot/mattstruble-skills/`：game-narrative、level-design、原始 MIT LICENSE 和全部六个 references。
-- `SHA256SUMS.txt`：所有候选区交付文件的 SHA-256 清单（不包含清单自身）。
+- `SHA256SUMS.txt`：所有候选区交付文件的 SHA-256 清单 36 条（不包含清单自身）。
 
 ## 保护边界
 
