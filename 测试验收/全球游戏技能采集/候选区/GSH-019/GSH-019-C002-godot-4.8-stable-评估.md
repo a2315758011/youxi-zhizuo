@@ -13,7 +13,7 @@ upstream:
   commit_or_version: 4.8-stable engine commit 6b1d9928daae3867beddb1110a99468b4b09cf34；release-policy docs commit 4aed44e42613ede84af6f58ccecb8951e6f913fa
   checked_at: 2026-12-15
 license:
-  type: MIT (engine); Godot documentation has separate attribution terms
+  type: MIT (engine); documentation content has separate license/attribution terms
   file: https://github.com/godotengine/godot/blob/4.8-stable/LICENSE.txt
   redistribution: CONDITIONAL
 target:
