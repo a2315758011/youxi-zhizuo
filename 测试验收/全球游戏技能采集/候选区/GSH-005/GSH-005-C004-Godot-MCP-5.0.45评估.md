@@ -10,7 +10,7 @@ upstream:
   url: https://github.com/bebabinlarsson-blip/Godot-MCP
   author: bebabinlarsson-blip
   default_branch: main
-  commit_or_version: ca83a58f0b6d...; release v5.0.45 (2026-09-26)
+  commit_or_version: ca83a58e730f6332106c006e49ed9dd8bd5f3d8a; release v5.0.45 (2026-09-26)
   checked_at: 2026-12-15
 license:
   type: MIT
