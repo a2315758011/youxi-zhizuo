@@ -19,15 +19,15 @@
 ## 3. 独特增量
 - 安装时可指定 `@TAG` 或 `@SHA`，并用 `--pin` 锁定版本。
 - 安装时写入 provenance 元数据：来源仓库、ref、tree SHA。
-- `gh skill update` 根据 provenance 检查上游变更。
-- `gh skill publish --dry-run` 可先校验发布条件；`--fix` 可修复元数据。
-- Copilot 支持项目路径 `.github/skills`、`.claude/skills`、`.agents/skills`，个人路径 `~/.copilot/skills`、`~/.agents/skills`。
+- `gh skill update` 自动扫描已知 host 的项目/用户技能目录，根据本地 tree SHA 和 provenance 检查上游变更；支持 `--dry-run`。
+- `gh skill publish --dry-run` 会按 Agent Skills 规范验证并检查 GitHub 远端安全设置；`--fix` 可清除安装时注入的 metadata。
+- 项目级多个 host 共用 `.agents/skills`；CLI 也会按目标 host 安装到各自路径。使用本地目录安装时文件是复制而非 symlink，并注入 local-path tracking metadata。
 
 ## 4. 目标与依赖
 - 引擎：无关；可用于本库各引擎技能的发现和分发。
 - Host：GitHub Copilot CLI、Cloud Agent、Copilot app、VS Code/Visual Studio/JetBrains Agent Mode（IDE 版本能力需核验）。
 - 依赖：GitHub CLI 2.90.0+；`gh skill` 处于 public preview，需网络及 GitHub 访问。
-- 权限：安装会写入 Agent 技能目录；预览不会安装。GitHub 明确警告技能内容未经平台验证，可能含提示注入或恶意脚本。
+- 权限：安装会写入目标 Agent 技能目录；预览不会安装。GitHub 明确警告技能内容未经平台验证，可能含提示注入或恶意脚本。官方文档说明 `@VERSION` 与 `--pin` 不能同时使用。
 - 许可：CLI 本身不作为本轮复制对象；awesome-copilot MIT，但每个技能的许可证/NOTICE 仍需单独检查。
 
 ## 5. 实际阅读文件
