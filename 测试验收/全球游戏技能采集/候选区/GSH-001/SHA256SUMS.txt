@@ -14,4 +14,4 @@ a203f7d3b5f95b64f2f72685dc6115743933b7d0d5d2c1f818c9447f9b2f2dd0  测试验收/�
 a5c003b95ecfba90372100552b482f0ad1fbd3b3325815bc29a5a766f9f4b929  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-grok-build-skills-评估.md
 b72211b9aa592f4096d15f6f6a9064251f923a223b9f6e63352ed47b12c15ae1  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-codebuddy-workbuddy-skills-评估.md
 49bfef3ccf1d7897cbc6aad3e925e59945e955078ff064416d49af3206b8c465  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-生态地图与兼容矩阵.md
-71f7e57d4c7ed1d524a8c53aaaa0a940cefa0e5e5e1fe4261bcabc6ecee8fd89  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
+d555eb94b54b520a91edd3231df5b67e248aebfa2ab7288d458c190eac4fe9b7  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
