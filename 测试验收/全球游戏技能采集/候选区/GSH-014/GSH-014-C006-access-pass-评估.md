@@ -51,3 +51,43 @@
 - quality_grade: C（商业工具，源代码/算法/买方许可未审阅）
 - 建议路径：来源登记至 `程序开发/专业游戏技能库来源与中文调度索引.md` 的“工具参考”区域。
 - 理由：覆盖光敏风险筛查的方向值得跟踪，但不能仅凭作者页面描述认定检测可靠；不建议在没有试用证据时购买。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-014-C006
+task_id: GSH-014
+agent_id: GPT6-GSH014-GAME-ACCESSIBILITY-20261215
+name: Access Pass / AccessSmith
+upstream:
+  repository: null
+  url: https://theluckyduck666.itch.io/accesssmith
+  author: TheLuckyDuck666
+  default_branch: itch.io-listing
+  commit_or_version: published 2026-10-04; updated 2026-10-20; no version number visible
+  checked_at: 2026-12-15
+license:
+  type: proprietary / buyer license not reviewed
+  file: not publicly available on listing
+  redistribution: NOT_ALLOWED
+target:
+  engines: [engine-neutral screenshot QA]
+  versions: [current HTML5 listing]
+  platforms: [browser]
+  agent_tools: [manual screenshot review]
+dependencies: [browser; Pro one-time purchase listed at USD 9.99]
+reviewed_files: [Access Pass listing, Access Pass Pro listing]
+duplicate_check:
+  related_existing_paths: [game-ui-ux/SKILL.md; dichroma source reference]
+  overlap: PARTIAL
+  unique_delta: combined screenshot CVD/contrast/photosensitivity scan and report
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [listing reviewed; not downloaded or run]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#工具参考
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [buyer license, algorithm accuracy, offline/network behavior, report quality, runtime compatibility]
+decision_reason: Proprietary tool with no source or verified tests; do not purchase or redistribute based on listing claims alone.
+```
