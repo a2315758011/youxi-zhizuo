@@ -1,0 +1,36 @@
+SHA-256 manifest for the Cocos Virtual List candidate package.
+Hash input: UTF-8 bytes of the exact candidate-branch file contents retrieved from GitHub.
+Includes 28 upstream skills/ files plus original LICENSE, original README (SOURCE-README.md), and import provenance (SOURCE.md).
+Manifest excludes itself to avoid self-reference.
+
+fc589d514e30b827112122a819f1eae5c46e4c5abfe5b37b823cc0c030addeed  skill/cocos-virtual-list/SKILL.md
+f1262b7b245d4478f75d634099b732de01d034eb6ac969e88829a0a4efb96d2e  skill/cocos-virtual-list/examples/VirtualListView.ts
+445fd0e09618784f3bdbcc198200a3b7a7328f6f30d4dccb1f7daa99a3b85048  skill/cocos-virtual-list/examples/usage-example.ts
+c45a3af0d137d588eb5ae26d0b956e5140c2c71e0763e7cc4c880a5abdac5056  skill/cocos-virtual-list/references/01-architecture-and-algorithms.md
+53f717c8bfa5a9972ed14b8d3fb2357605469b9ff34a6cd9d3d652f5b273b370  skill/cocos-virtual-list/references/02-pitfalls-and-details.md
+d6735decc39cb85cf746c11b21cecccaddcdb06c599578b9490b1600fe23c0c4  skill/cocos-virtual-list/references/03-method-b-and-layered-rendering.md
+25e30545eb284633bd604452a98f6d24967861cbb1274eeacfb7d69e9019b2f9  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/README.md
+a1d3ce994cc28c9334e0677fac24d1e8bb191ac95e6bf1da9015e19e8574443d  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/components/VirtualList.ts
+c6c2993822226e79be24cc75c7340734d9bef439a146f3d9f61eb7087086bbf5  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/js/VirtualListDemo.ts
+03e1c790530ab423078213d041029042499092712982c7d09aee956a826d3e72  LICENSE
+667fcc07683bff6e909fb5e3d382d288a221d8282204385bc50f17d1cd0d9592  SOURCE-README.md
+228d6c48e7b311c117022f41fc25670d48d72a349a5d74536c1215a68d23043c  SOURCE.md
+023153bc9e68c7f6fd7f16d1b6a703fb49ab6e8d253e91ceff010fedf55a2099  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/package.json
+4c95d3a2789c76d10e48b0abe0bed2bcbbad2e5e6b4fee5d251d6a9e40d8bc94  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/vitual-list.scene
+03855564f1db3ad9d323e70217bd110991644c4690880b1efd0283dc0772776c  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/vitual-list.scene.meta
+889d457641c7d7fa437f55bb44064ff7bd12bb990627a8c10fb4b88e75f4c303  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/components/VirtualList.ts.meta
+a5776dc9c4072a9dded69a6e9de01032a3b139006d2d9b09eac358d322ab8bc4  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/js.meta
+e62ff8bac8c2cddd77fa4c233c3bd18e284a741ecd924fe9b65ced6c8b7b42a7  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/js/VirtualListDemo.ts.meta
+14b7710b997574e757527ef8fe9996181b9e5d4578fd4ea61c59fe554625242c  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/.creator/asset-template/typescript/Custom Script Template Help Documentation.url
+8b0d5f0b490c41b322ccbc5265c5733fa7000393c344456e425f416c83e68cb5  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/.creator/default-meta.json
+67d1bf5270ff8e6655818839339d3d311b52d6316d1f075859772510fed80517  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/.gitignore
+51182318b9700512da392ce311ded4ad2fe95d059c48ea305bda7a6dfcbd9b02  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list.meta
+3a0122b3d6ac60796b38ba9a93c8a5cd780dcce52b230b65948d57705d162a95  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/assets/virtual-list/components.meta
+a3e1a8df580b6ebec15ad16c9bbef785806567bfbc093821852bb3606028e702  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/builder.json
+1adc4f0aa9368370a0b76794d1b53618f4d00f0bf10f65683bcb37c701a59189  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/cocos-service.json
+4c3240ad2dc3c4769c4c1a6bc201b8fa3e46240a8f016e5bb0ff0a908496732a  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/device.json
+18e5af63a949ffe0d15a86200d51a54ff2e572c2192611d2ffb525c309d2e386  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/engine.json
+01335164a3eac5dc66a4d6b435ebf14e41e7a3077acf9fbb77878bf8d3d4cf8f  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/information.json
+c8b51fb56a3cb893fc311f6c479b5ff6851b2bdd1d2acd5d1007ba2d5dc52c4f  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/program.json
+c3e158ed62f1a2f14534fe0961f074f6ac7e2c2177f75270c472b86d36119794  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/settings/v2/packages/project.json
+959de640317e3f829cc0809b6abe20510de8d1e5a52ac7588da56506fdd260f3  skill/cocos-virtual-list/examples/cocos-3.8.6-project-demo/tsconfig.json
