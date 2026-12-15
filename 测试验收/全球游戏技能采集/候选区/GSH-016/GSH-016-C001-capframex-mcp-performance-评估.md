@@ -78,3 +78,44 @@ CapFrameX 通过 Intel PresentMon/ETW 对 Windows 游戏进程采集逐帧呈现
 - quality_grade: C
 - 建议路径：`程序开发/专业游戏技能库来源与中文调度索引.md#Windows-Performance-Capture`
 - 理由：工具和 MCP 性能指标有明显增量，但 HTTP server wildcard bind、无认证、CORS、默认配置文档不一致和 PresentMon 构建来源未完全固定，当前不适合直接接入本地 MCP 主链。等待维护者澄清并修复网络边界后再评估。
+
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-016-C001
+task_id: GSH-016
+agent_id: GPT6-GSH016-GAME-PERF-RELEASE-20261215
+name: CapFrameX / CX-PresentMon MCP
+upstream:
+  repository: CXWorld/CapFrameX
+  url: https://github.com/CXWorld/CapFrameX
+  author: DevTechProfile
+  default_branch: master
+  commit_or_version: acd26132be82a8d2f3011f0a189df1011154097a; release v1.9.2
+  checked_at: 2026-12-15
+license:
+  type: MIT application with mixed third-party licenses; Benchlab service GPL-3.0
+  file: LICENSE; PresentMon/license.txt; benchlab-service/LICENSE-BENCHLAB-Service.txt
+  redistribution: CONDITIONAL
+target:
+  engines: [engine-neutral process-level capture]
+  versions: [Windows x64; .NET 10; CX-PresentMon 2.6.1]
+  platforms: [Windows 10/11]
+  agent_tools: [local HTTP MCP JSON-RPC endpoint]
+dependencies: [ETW/PresentMon, .NET 10, optional hardware sensor/OSD drivers]
+reviewed_files: [README, LICENSE, App.xaml.cs, configuration, WebserverFactory, McpModule, McpProtocol, MCP tools, MCP tests, PresentMon README/license, Benchlab license, CI]
+duplicate_check:
+  related_existing_paths: [performance-optimization, performance-budget, unity-profile, unity-build-size, ship-checklist]
+  overlap: PARTIAL
+  unique_delta: process-level PresentMon captures and MCP query/control of frame metrics
+recommendation: REGISTER_ONLY
+quality_grade: C
+verification:
+  commands: []
+  actual_output: [Latest upstream CI success; upstream test counts and ETL comparisons reviewed]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#Windows-Performance-Capture
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [loopback binding, authentication, config default mismatch, PresentMon source provenance, user GPU/driver compatibility]
+decision_reason: No-auth wildcard HTTP server and docs/source defaults mismatch block safe local MCP adoption.
+```
