@@ -73,3 +73,43 @@
 - 建议路径：`程序开发/AI游戏并行试玩协同/SKILL.md`
 - 采用方式：只采用并行试玩编排、独立会话、profile/probe 契约、报告 schema、聚合与证据提交方法；本仓库自写通用 Agent 版，不复制 Claude Code 专属指令，也不直接引入 Playtester Python 运行时。
 - 理由：对现有 game QA / harness / validation 技能有明确增量；MIT 许可清晰，且上游 CI 实际运行测试与 demo smoke。当前无用户工程实测，最多 B 级。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-015-C001
+task_id: GSH-015
+agent_id: GPT6-GSH015-GAME-QA-20261215
+name: Preponderous Software Playtester
+upstream:
+  repository: Preponderous-Software/playtester
+  url: https://github.com/Preponderous-Software/playtester
+  author: Daniel McCoy Stephenson
+  default_branch: main
+  commit_or_version: 4d8ee5765dbc339ff7ec331da84930b8d5437fb8; package 0.3.1.dev0; release v0.3.0
+  checked_at: 2026-12-15
+license:
+  type: MIT
+  file: LICENSE
+  redistribution: ALLOWED
+target:
+  engines: [profile-based; engine-neutral harness]
+  versions: [Python >=3.8; alpha]
+  platforms: [Linux; WSL2; Windows desktop driver serial only]
+  agent_tools: [Claude Code coordinator native; other agents require adaptation]
+dependencies: [Xvfb, xdotool, ImageMagick import, Mesa llvmpipe for OpenGL; game-specific build toolchain]
+reviewed_files: [README.md, LICENSE, pyproject.toml, playtest/SKILL.md, AGENT_PLAYTESTING.md, PROFILES.md, PROBE_CONTRACT.md, aggregate.py, report.py, session.py, live tests, build workflow]
+duplicate_check:
+  related_existing_paths: [game-qa, gameplay-harness, gameplay-validation, test-matrix, gamedev-game-testing, gamedev-verification]
+  overlap: PARTIAL
+  unique_delta: parallel AI sessions with per-agent goals, probe contract, structured reports and cross-session aggregation
+recommendation: PARTIAL_ADAPT
+quality_grade: B
+verification:
+  commands: []
+  actual_output: [Upstream CI 408 tests pass; demo smoke PASS; 30 ghost tests OK]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/AI游戏并行试玩协同/SKILL.md
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [Cocos/Phaser profile, WSL2 environment, parallel resource limits, non-Claude agent adapters]
+decision_reason: Reuse the orchestration concept in an original generic skill; do not copy the Claude-only skill or runtime.
+```
