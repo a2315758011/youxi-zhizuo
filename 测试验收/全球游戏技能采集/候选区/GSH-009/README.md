@@ -17,6 +17,12 @@
 - `upstream-snapshot/`：只保存建议局部适配的 MengTo/Skills 原始文件、MIT LICENSE 和本地隔离测试。
 - `SHA256SUMS.txt`：候选区文件 SHA-256 清单（不包含清单自身）。
 
+## 当前验证
+
+- SHA-256：14/14 PASS。
+- MengTo chain planner：8 项隔离断言 PASS。
+- 用户具体游戏工程测试：未执行。
+
 ## 保护边界
 
 没有复制整个上游仓库；没有执行任何上游安装/网络脚本；没有修改 main、正式技能库、来源索引、任务矩阵或其他 Agent 文件。未在用户具体游戏工程实测，所有候选最高为 B/C 级。
