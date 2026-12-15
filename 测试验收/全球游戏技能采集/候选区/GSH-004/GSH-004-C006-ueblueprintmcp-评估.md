@@ -3,7 +3,7 @@
 - **结论：REJECT**
 - **质量等级：C**
 - **来源：** https://github.com/lilklon/UEBlueprintMCP
-- **固定版本：** commit `9d732ff`（2026-02-18，main）
+- **固定版本：** commit `9d732ffcb02d4b05bc699f30142ddbb13f0717a6`（2026-02-18，main）
 - **许可证：** GitHub license metadata 为 null；README 自称 MIT，但仓库未提供 LICENSE 文件/许可证全文，不能据 README 文字自行推定再分发授权。
 
 ## 1. 解决的真实问题
