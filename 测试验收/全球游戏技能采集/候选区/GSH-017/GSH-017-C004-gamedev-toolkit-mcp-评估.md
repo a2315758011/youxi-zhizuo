@@ -13,7 +13,7 @@ upstream:
   commit_or_version: "8ae2a16be7aff9b7c151104f32986df553252d45（commit date 2026-07-30；last push 2026-10-01）"
   checked_at: 2026-12-15T13:46:00+08:00
 license:
-  type: "GPL-3.0-or-later（GitHub API 元数据标为 GPL-3.0；toolkit.json/COPYRIGHT 标为 GPL-3.0-or-later，需维护者确认差异）"
+  type: "GPL-3.0（根 LICENSE 与 GitHub API 元数据）；README/COPYRIGHT 声明 GPL-3.0-or-later，需维护者确认 SPDX 差异；toolkit.json 另列各子组件许可证"
   file: LICENSE; COPYRIGHT; toolkit.json
   redistribution: CONDITIONAL
 target:
