@@ -5,13 +5,13 @@ Manifest does not include its own hash (self-reference avoided).
 3b837c2366ec3d7eee0f62f6b4f6e96e8e3386918cd65ad246cdc378e54d50be  测试验收/全球游戏技能采集/候选区/GSH-001/00-任务认领.md
 13a5a8c1d9085a83c4bb9febbe93702295cf7941b24562e553a7f192d9e37bcd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-agent-skills-spec-评估.md
 d13747e119abf85b579cb3f2d44ea406a8e71155b0e446e49aae826e5aa64798  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-anthropic-skill-creator-评估.md
-0eeec0c375eef11a7834b1bc95ec777f60a665507eefaa40bd5f1f4210dc21dd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-github-copilot-gh-skill-评估.md
-76c2b485cf81dff49e9e9b605dbb7b8201336ac9e6c7686decc1093e3cea96fd  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-skills-legacy-评估.md
+80550186d1f58e5110dfec13a612fbc0498a532086098e79e74302f9a341e7b7  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-github-copilot-gh-skill-评估.md
+52e031a1e40f51ffd17d64aa8769ab3381eef0ec012e27bc1de5b6f397313daf  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-skills-legacy-评估.md
 f34328e31d51b439eaa4ff11620dd3ff46bc0d9d8d8b59b7242135d0445c9814  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-plugins-评估.md
 ddbcbfb40e2bbe2c84005a8b062788eccce3c385be4def7c90d1c00d9305cf42  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-openai-game-studio-plugin-评估.md
 a203f7d3b5f95b64f2f72685dc6115743933b7d0d5d2c1f818c9447f9b2f2dd0  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-gemini-cli-skills-评估.md
 0e40f7abbf13059ebe51ce76a0a8d6d1218014f95a3b3b4bd449b27137de16f7  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-opencode-skills-评估.md
 a5c003b95ecfba90372100552b482f0ad1fbd3b3325815bc29a5a766f9f4b929  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-grok-build-skills-评估.md
 b72211b9aa592f4096d15f6f6a9064251f923a223b9f6e63352ed47b12c15ae1  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-codebuddy-workbuddy-skills-评估.md
-3cd440a4fa7343238cf2ac06b9f4f28b20b5bfd0d2f99cced5fc755891b61377  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-生态地图与兼容矩阵.md
-23240782c4d4c1b44442fd51ffb5cbd96fcac09d1e465e88c18cb9263bab55bf  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
+49bfef3ccf1d7897cbc6aad3e925e59945e955078ff064416d49af3206b8c465  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-生态地图与兼容矩阵.md
+71f7e57d4c7ed1d524a8c53aaaa0a940cefa0e5e5e1fe4261bcabc6ecee8fd89  测试验收/全球游戏技能采集/候选区/GSH-001/GSH-001-成果交接报告.md
