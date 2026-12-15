@@ -61,3 +61,43 @@ Qaping 的服务端产品把游戏团队的测试目标交给真实玩家试玩�
 - quality_grade: B
 - 建议路径：`程序开发/专业游戏技能库来源与中文调度索引.md` 的 Human Playtest / Windows Replay 工具参考区域。
 - 理由：真人试玩是当前技能库的重要外部增量；本地 Rig 也有完整 MIT 源码和跨平台 CI。但其 provisioning 会安装驱动并修改注册表，需要管理员权限；对用户工作站不可直接自动安装。优先登记远程真人测试方法，Rig 仅在独立测试机评估。
+## J. 结构化登记（03 模板字段）
+
+```yaml
+candidate_id: GSH-015-C003
+task_id: GSH-015
+agent_id: GPT6-GSH015-GAME-QA-20261215
+name: Qaping Human Playtest + Replay Rig
+upstream:
+  repository: alex-durango/qaping
+  url: https://github.com/alex-durango/qaping
+  author: Alex Durango
+  default_branch: main
+  commit_or_version: d7cfdc82c3a456ac7c3a03ecbceed90f831ebe3e; @qaping/rig 0.2.4
+  checked_at: 2026-12-15
+license:
+  type: MIT (repository and replay package)
+  file: LICENSE; replay/LICENSE
+  redistribution: ALLOWED for code in repository; remote service separate
+target:
+  engines: [engine-neutral Windows game process]
+  versions: [Node >=20; Python 3.12 for virtual pad]
+  platforms: [Windows 10/11 x64]
+  agent_tools: [Qaping MCP/service; local qaping-rig CLI]
+dependencies: [FFmpeg, PresentMon, optional vgamepad/ViGEmBus; elevated PowerShell provisioning]
+reviewed_files: [README.md, LICENSE, docs7 skill/replay/controller pages, replay README/LICENSE/package, input/scheduler/pad/capture/receipt modules, provision.ps1, rig tests, replay workflow]
+duplicate_check:
+  related_existing_paths: [gameplay-harness, gameplay-validation, game-qa]
+  overlap: PARTIAL
+  unique_delta: external human testers and physical-input black-box replay with build receipt
+recommendation: REGISTER_ONLY
+quality_grade: B
+verification:
+  commands: []
+  actual_output: [Upstream Ubuntu and Windows CI passed npm test, npm pack --dry-run and version command]
+  user_project_test: NOT_RUN
+proposed_path: 程序开发/专业游戏技能库来源与中文调度索引.md#Human-Playtest-Replay
+sha256_manifest: [../SHA256SUMS.txt]
+unverified: [credit USD cost, service data retention, Windows driver install, WER registry behavior on user workstation]
+decision_reason: Human playtest service is unique; local rig provisioning is privileged and must not be installed by default.
+```
